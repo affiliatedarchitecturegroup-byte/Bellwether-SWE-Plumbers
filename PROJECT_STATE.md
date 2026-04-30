@@ -10,29 +10,27 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P0.1 (IN PROGRESS) |
-| **Overall Progress** | 0 / 150 iterations complete |
-| **LoC Written** | ~1,200 / ~398,000 SLOC |
-| **Last Updated** | April 2026 |
-| **Next Action** | Complete P0.1 — Monorepo setup |
+| **Current Iteration** | P0.2 (NEXT TO START) |
+| **Overall Progress** | 1 / 150 iterations complete |
+| **Next Action** | Begin P0.2 — Infrastructure setup |
 
 ---
 
 ## ✅ COMPLETED ITERATIONS
 
-*(None yet — project in planning phase)*
+**P0.1: Nx/Turborepo monorepo setup** (Completed April 2026)
+- ✅ Created directory structure (apps/, services/, packages/, etc.)
+- ✅ Initialized pnpm workspace with nx.json and pnpm-workspace.yaml
+- ✅ Added Nx to monorepo root
+- ✅ Moved corporate website to apps/web-corporate/ with project.json
+- ✅ Committed, pushed branch, merged PR to main
+- ✅ Updated PROJECT_STATE.md
 
 ---
 
 ## 🔄 IN PROGRESS
 
-**P0.1: Nx/Turborepo monorepo setup**
-- ✅ Created directory structure (apps/, services/, packages/, etc.)
-- ✅ Initialized pnpm workspace
-- ✅ Added Nx configuration
-- ✅ Moved corporate website to apps/web-corporate/
-- ✅ Created project.json for web-corporate
-- ⏳ Update PROJECT_STATE.md after completion
+*(None — ready for next iteration)*
 
 ---
 
@@ -46,11 +44,11 @@
 
 | Phase | Iterations | Complete | Remaining | % Done |
 |---|---|---|---|---|
-| Phase 0 — Foundations | 12 | 0 | 12 | 0% |
+| Phase 0 — Foundations | 12 | 1 | 11 | 8% |
 | Phase 1 — Core Platform | 48 | 0 | 48 | 0% |
 | Phase 2 — Intelligence Layer | 52 | 0 | 52 | 0% |
 | Phase 3 — Scale & Optimise | 38 | 0 | 38 | 0% |
-| **TOTAL** | **150** | **0** | **150** | **0%** |
+| **TOTAL** | **150** | **1** | **149** | **0.7%** |
 
 ---
 
