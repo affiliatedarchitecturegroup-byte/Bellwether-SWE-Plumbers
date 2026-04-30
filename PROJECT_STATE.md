@@ -10,9 +10,9 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P0.6 (IN PROGRESS) |
-| **Overall Progress** | 5 / 150 iterations complete |
-| **Next Action** | Complete P0.6 — Ecommerce service foundation |
+| **Current Iteration** | P0.7 (NEXT TO START) |
+| **Overall Progress** | 6 / 150 iterations complete |
+| **Next Action** | Begin P0.7 — ERP service foundation |
 
 ---
 
@@ -67,11 +67,22 @@
 - ✅ Committed, pushed branch, merged PR to main
 - ✅ Updated PROJECT_STATE.md
 
+**P0.6: Ecommerce service foundation** (Completed April 2026)
+- ✅ Created TypeScript/Express service structure with Mongoose MongoDB integration
+- ✅ Implemented product CRUD operations with variants, inventory, specifications, and 15K SKU strategy
+- ✅ Added comprehensive product types with categories, brands, pricing tiers, and dimensions
+- ✅ Created Joi validation schemas for product creation, updates, and advanced filtering
+- ✅ Added Winston logging, error handling, and database connection management
+- ✅ Configured Nx project for TypeScript service with build/serve/test/lint targets
+- ✅ Added detailed service README with API docs, MongoDB schema, and hybrid fulfillment
+- ✅ Committed, pushed branch, merged PR to main
+- ✅ Updated PROJECT_STATE.md
+
 ---
 
 ## 🔄 IN PROGRESS
 
-**P0.6: Ecommerce service foundation**
+*(None — ready for next iteration)*
 - ✅ Created TypeScript/Express service structure with Mongoose MongoDB integration
 - ✅ Implemented product CRUD operations with variants, inventory, and specifications
 - ✅ Added comprehensive product types with categories, brands, pricing, and dimensions
@@ -123,7 +134,7 @@
 
 | Phase | Iterations | Complete | Remaining | % Done |
 |---|---|---|---|---|
-| Phase 0 — Foundations | 12 | 5 | 7 | 42% |
+| Phase 0 — Foundations | 12 | 6 | 6 | 50% |
 | Phase 1 — Core Platform | 48 | 0 | 48 | 0% |
 | Phase 2 — Intelligence Layer | 52 | 0 | 52 | 0% |
 | Phase 3 — Scale & Optimise | 38 | 0 | 38 | 0% |
@@ -154,7 +165,7 @@
 | auth-service | Go | 🟡 In progress | PostgreSQL | — |
 | user-service | TypeScript | 🟡 In progress | PostgreSQL | — |
 | job-service | Rust | 🟡 In progress | PostgreSQL | — |
-| ecommerce-service | TypeScript | ⚪ Not started | MongoDB | — |
+| ecommerce-service | TypeScript | 🟡 In progress | MongoDB | — |
 | erp-service | Java | ⚪ Not started | PostgreSQL | — |
 | inventory-service | Rust | ⚪ Not started | PostgreSQL | — |
 | notification-service | Go | ⚪ Not started | Redis | — |
@@ -200,13 +211,13 @@
 | Category | Target SLOC | Written | % |
 |---|---|---|---|
 | Frontend | 156,000 | ~1,200 | ~0.8% |
-| Backend Services | 152,700 | ~2,293 | ~1.5% |
+| Backend Services | 152,700 | ~3,413 | ~2.2% |
 | Smart Contracts | 7,300 | 0 | 0% |
 | Infrastructure | 10,600 | ~332 | ~3% |
 | Shared Libraries | 11,500 | 0 | 0% |
 | Testing Suite | 52,500 | 0 | 0% |
 | Documentation | 7,500 | 0 | 0% |
-| **TOTAL** | **398,100** | **~3,825** | **~1.0%** |
+| **TOTAL** | **398,100** | **~4,945** | **~1.2%** |
 
 ---
 
