@@ -8,7 +8,13 @@
     "build": "nx build",
     "test": "nx test",
     "lint": "nx lint",
-    "e2e": "nx e2e"
+    "e2e": "nx e2e",
+    "dev": "nx run-many --target=serve --all --parallel",
+    "infra:up": "docker compose -f infra/docker/docker-compose.dev.yml up -d",
+    "infra:down": "docker compose -f infra/docker/docker-compose.dev.yml down",
+    "infra:logs": "docker compose -f infra/docker/docker-compose.dev.yml logs -f",
+    "migrate:dev": "echo 'Migrations not yet implemented - will be added per service'",
+    "seed:dev": "echo 'Seeding not yet implemented - will be added per service'"
   },
   "devDependencies": {
     "nx": "^22.7.1"

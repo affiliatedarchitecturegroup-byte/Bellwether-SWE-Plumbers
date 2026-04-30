@@ -10,9 +10,9 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P0.2 (NEXT TO START) |
+| **Current Iteration** | P0.2 (IN PROGRESS) |
 | **Overall Progress** | 1 / 150 iterations complete |
-| **Next Action** | Begin P0.2 — Infrastructure setup |
+| **Next Action** | Complete P0.2 — Infrastructure setup |
 
 ---
 
@@ -30,7 +30,12 @@
 
 ## 🔄 IN PROGRESS
 
-*(None — ready for next iteration)*
+**P0.2: Infrastructure setup**
+- ✅ Created Docker Compose for dev environment (PostgreSQL, MongoDB, Redis, ClickHouse, Meilisearch, NATS, IPFS, MailHog)
+- ✅ Added database initialization scripts
+- ✅ Created infrastructure scripts in package.json
+- ✅ Added infra README with setup instructions
+- ⏳ Update PROJECT_STATE.md after completion
 
 ---
 
