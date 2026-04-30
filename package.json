@@ -18,5 +18,10 @@
   },
   "devDependencies": {
     "nx": "^22.7.1"
-  }
+  },
+  "workspaces": [
+    "apps/**",
+    "services/**",
+    "packages/**"
+  ]
 }
