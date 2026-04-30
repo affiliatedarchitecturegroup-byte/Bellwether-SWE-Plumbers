@@ -1,0 +1,179 @@
+# PROJECT_STATE.md
+## Bellwether SWE Plumbers — Live HITL Development State
+> This file is updated at the end of every iteration. Always load this before starting a new session.
+
+---
+
+## 🟡 CURRENT STATUS
+
+| Field | Value |
+|---|---|
+| **Current Phase** | Phase 0 — Foundations |
+| **Current Sub-Phase** | P0 — Pre-start (planning complete) |
+| **Current Iteration** | P0.1 (IN PROGRESS) |
+| **Overall Progress** | 0 / 150 iterations complete |
+| **LoC Written** | ~1,200 / ~398,000 SLOC |
+| **Last Updated** | April 2026 |
+| **Next Action** | Complete P0.1 — Monorepo setup |
+
+---
+
+## ✅ COMPLETED ITERATIONS
+
+*(None yet — project in planning phase)*
+
+---
+
+## 🔄 IN PROGRESS
+
+**P0.1: Nx/Turborepo monorepo setup**
+- ✅ Created directory structure (apps/, services/, packages/, etc.)
+- ✅ Initialized pnpm workspace
+- ✅ Added Nx configuration
+- ✅ Moved corporate website to apps/web-corporate/
+- ✅ Created project.json for web-corporate
+- ⏳ Update PROJECT_STATE.md after completion
+
+---
+
+## 🔴 BLOCKERS
+
+*(None currently)*
+
+---
+
+## 📋 PHASE PROGRESS
+
+| Phase | Iterations | Complete | Remaining | % Done |
+|---|---|---|---|---|
+| Phase 0 — Foundations | 12 | 0 | 12 | 0% |
+| Phase 1 — Core Platform | 48 | 0 | 48 | 0% |
+| Phase 2 — Intelligence Layer | 52 | 0 | 52 | 0% |
+| Phase 3 — Scale & Optimise | 38 | 0 | 38 | 0% |
+| **TOTAL** | **150** | **0** | **150** | **0%** |
+
+---
+
+## 🏗️ INFRASTRUCTURE STATE
+
+| Component | Status | URL / Detail |
+|---|---|---|
+| AWS EC2 | ⚪ Not provisioned | — |
+| Coolify OSS | ⚪ Not installed | — |
+| Traefik | ⚪ Not configured | — |
+| Domain | ⚪ Not configured | bellwetherswe.co.za |
+| Infisical OSS | ⚪ Not deployed | — |
+| NATS JetStream | ⚪ Not deployed | — |
+| Kong OSS | ⚪ Not configured | — |
+| Polygon CDK Node | ⚪ Not deployed | — |
+| Observability Stack | ⚪ Not deployed | — |
+
+---
+
+## 🗂️ SERVICES STATE
+
+| Service | Language | Status | DB | Tests |
+|---|---|---|---|---|
+| auth-service | Go | ⚪ Not started | PostgreSQL | — |
+| user-service | TypeScript | ⚪ Not started | PostgreSQL | — |
+| job-service | Rust | ⚪ Not started | PostgreSQL | — |
+| ecommerce-service | TypeScript | ⚪ Not started | MongoDB | — |
+| erp-service | Java | ⚪ Not started | PostgreSQL | — |
+| inventory-service | Rust | ⚪ Not started | PostgreSQL | — |
+| notification-service | Go | ⚪ Not started | Redis | — |
+| workflow-service | Elixir | ⚪ Not started | PostgreSQL | — |
+| messaging-service | Elixir | ⚪ Not started | PostgreSQL+Redis | — |
+| ai-service | Python | ⚪ Not started | — | — |
+| blockchain-service | TypeScript | ⚪ Not started | — | — |
+| analytics-service | Python | ⚪ Not started | ClickHouse | — |
+| search-service | Rust | ⚪ Not started | Meilisearch | — |
+| media-service | Go | ⚪ Not started | IPFS | — |
+| compliance-service | TypeScript | ⚪ Not started | PostgreSQL | — |
+
+---
+
+## 📦 FRONTEND APPS STATE
+
+| App | Framework | Status | Route |
+|---|---|---|---|
+| Corporate Website | Next.js 15 | ✅ v1 prototype | bellwetherswe.co.za |
+| Ecommerce Store | Next.js 15 | ⚪ Not started | store.bellwetherswe.co.za |
+| Client Portal | Next.js 15 | ⚪ Not started | portal.bellwetherswe.co.za |
+| Admin / ERP Dashboard | Next.js 15 | ⚪ Not started | admin.bellwetherswe.co.za |
+| Workflow PM System | Next.js 15 | ⚪ Not started | work.bellwetherswe.co.za |
+| Messaging System | Next.js 15 | ⚪ Not started | (embedded in work.) |
+| Mobile Field App | React Native | ⚪ Not started | App Store / Play Store |
+
+---
+
+## ⛓️ BLOCKCHAIN STATE
+
+| Contract | Status | Address | Network |
+|---|---|---|---|
+| BellwetherCOC.sol | ⚪ Not written | — | Polygon CDK (TBD) |
+| BellwetherWarranty.sol | ⚪ Not written | — | Polygon CDK (TBD) |
+| BellwetherEscrow.sol | ⚪ Not written | — | Polygon CDK (TBD) |
+| BellwetherRegistry.sol | ⚪ Not written | — | Polygon CDK (TBD) |
+| BellwetherAccess.sol | ⚪ Not written | — | Polygon CDK (TBD) |
+
+---
+
+## 📊 LOC TRACKER
+
+| Category | Target SLOC | Written | % |
+|---|---|---|---|
+| Frontend | 156,000 | ~1,200 | ~0.8% |
+| Backend Services | 152,700 | 0 | 0% |
+| Smart Contracts | 7,300 | 0 | 0% |
+| Infrastructure | 10,600 | 0 | 0% |
+| Shared Libraries | 11,500 | 0 | 0% |
+| Testing Suite | 52,500 | 0 | 0% |
+| Documentation | 7,500 | 0 | 0% |
+| **TOTAL** | **398,100** | **~1,200** | **~0.3%** |
+
+---
+
+## 🧠 AI MODELS STATE
+
+| Model | Purpose | Status | Version |
+|---|---|---|---|
+| Dispatch Engine | Technician assignment | ⚪ Not built | — |
+| NLP Product Search | Semantic search | ⚪ Not built | — |
+| Quote Generator | LLM-based quoting | ⚪ Not built | — |
+| Predictive Maintenance | Failure prediction | ⚪ Not built | — |
+| Computer Vision | Site photo analysis | ⚪ Not built | — |
+| Compliance Doc Gen | COC draft generation | ⚪ Not built | — |
+| Demand Forecasting | Stock/staffing forecast | ⚪ Not built | — |
+| Voice-to-Job | Transcription | ⚪ Not built | — |
+
+---
+
+## 📝 DECISIONS LOG
+
+| # | Date | Decision | Rationale |
+|---|---|---|---|
+| D001 | Apr 2026 | Single PTY Ltd entity, 5 divisions | Simplicity, unified brand |
+| D002 | Apr 2026 | CIDB Grade 3→5 phased | Revenue-based scaling |
+| D003 | Apr 2026 | B-BBEE Level 2 from inception | Market access & compliance |
+| D004 | Apr 2026 | 15,000 SKUs Phase 1 | Market depth + feasibility |
+| D005 | Apr 2026 | Hybrid drop-ship + warehouse | Flexibility vs capital |
+| D006 | Apr 2026 | RAM + Dawn Wing + Fastway | SA coverage + reliability |
+| D007 | Apr 2026 | Polygon CDK for blockchain | ZK-rollup, low gas, sovereign chain |
+| D008 | Apr 2026 | Elixir for messaging + workflow | Phoenix Channels, concurrency, fault tolerance |
+| D009 | Apr 2026 | Rust for job-service + inventory | Performance-critical, memory safety |
+| D010 | Apr 2026 | Java/Spring for ERP | Enterprise patterns, mature ecosystem |
+| D011 | Apr 2026 | Meilisearch self-hosted | Open source, fast, no vendor lock |
+| D012 | Apr 2026 | AI freedom to prioritise features | Fortune delegated AI feature prioritisation |
+
+---
+
+## 📌 NOTES FOR NEXT SESSION
+
+- Confirm: Node.js version (recommend 22 LTS), pnpm as package manager
+- Confirm: GitHub organisation name for repo setup
+- Confirm: AWS region (recommend af-south-1 Cape Town or eu-west-1 Ireland)
+- Confirm: bellwetherswe.co.za domain registrar for DNS setup
+
+---
+
+*Status: ⚪ Not started | 🟡 In progress | ✅ Complete | 🔴 Blocked*

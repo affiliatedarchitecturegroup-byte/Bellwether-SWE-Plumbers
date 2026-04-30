@@ -1,0 +1,56 @@
+{
+  "name": "web-corporate",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/web-corporate/src",
+  "projectType": "application",
+  "tags": ["type:app", "platform:web"],
+  "targets": {
+    "build": {
+      "executor": "@nx/next:build",
+      "outputs": ["{projectRoot}/.next"],
+      "defaultConfiguration": "production",
+      "options": {
+        "outputPath": "apps/web-corporate"
+      },
+      "configurations": {
+        "development": {
+          "outputPath": "apps/web-corporate"
+        },
+        "production": {}
+      }
+    },
+    "serve": {
+      "executor": "@nx/next:server",
+      "defaultConfiguration": "development",
+      "options": {
+        "buildTarget": "web-corporate:build",
+        "dev": true
+      },
+      "configurations": {
+        "development": {
+          "buildTarget": "web-corporate:build:development",
+          "dev": true
+        },
+        "production": {
+          "buildTarget": "web-corporate:build:production",
+          "dev": false
+        }
+      }
+    },
+    "export": {
+      "executor": "@nx/next:export",
+      "options": {
+        "buildTarget": "web-corporate:build:production"
+      }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint"
+    },
+    "type-check": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "tsc --noEmit"
+      }
+    }
+  }
+}
