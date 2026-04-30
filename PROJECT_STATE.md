@@ -10,9 +10,9 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P0.5 (NEXT TO START) |
+| **Current Iteration** | P0.5 (IN PROGRESS) |
 | **Overall Progress** | 4 / 150 iterations complete |
-| **Next Action** | Begin P0.5 — Job service foundation |
+| **Next Action** | Complete P0.5 — Job service foundation |
 
 ---
 
@@ -61,7 +61,15 @@
 
 ## 🔄 IN PROGRESS
 
-*(None — ready for next iteration)*
+**P0.5: Job service foundation**
+- ✅ Created Rust service structure with Axum async web framework
+- ✅ Implemented job CRUD operations with PostgreSQL (jobs_db)
+- ✅ Added job state machine with 8 status transitions (DRAFT to CLOSED)
+- ✅ Created job models with priority levels, scheduling, and cost tracking
+- ✅ Added comprehensive input validation and error handling
+- ✅ Configured Nx project for Rust service with build/serve/test/lint targets
+- ✅ Added detailed service README with API docs, database schema, and state machine
+- ⏳ Update PROJECT_STATE.md after completion
 - ✅ Created TypeScript/Express service structure with standard layout
 - ✅ Implemented user CRUD operations with PostgreSQL
 - ✅ Added Joi validation schemas for input validation
