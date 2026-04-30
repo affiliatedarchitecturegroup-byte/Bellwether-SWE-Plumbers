@@ -1,0 +1,40 @@
+{
+  "name": "erp-service",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "services/erp-service/src",
+  "projectType": "application",
+  "tags": ["type:service", "language:java"],
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/erp-service && mvn clean compile"
+      },
+      "outputs": ["{projectRoot}/target"]
+    },
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/erp-service && mvn spring-boot:run"
+      }
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/erp-service && mvn test"
+      }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/erp-service && mvn spotless:check"
+      }
+    },
+    "deps": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/erp-service && mvn dependency:resolve"
+      }
+    }
+  }
+}

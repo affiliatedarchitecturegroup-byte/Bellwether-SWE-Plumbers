@@ -10,9 +10,9 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P0.7 (NEXT TO START) |
+| **Current Iteration** | P0.7 (IN PROGRESS) |
 | **Overall Progress** | 6 / 150 iterations complete |
-| **Next Action** | Begin P0.7 — ERP service foundation |
+| **Next Action** | Complete P0.7 — ERP service foundation |
 
 ---
 
@@ -82,7 +82,16 @@
 
 ## 🔄 IN PROGRESS
 
-*(None — ready for next iteration)*
+**P0.7: ERP service foundation**
+- ✅ Created Java/Spring Boot service structure with Maven and PostgreSQL
+- ✅ Implemented invoice CRUD operations with JPA entities and repositories
+- ✅ Added invoice lifecycle management with status tracking and financial calculations
+- ✅ Created DTOs for API responses and service layer separation
+- ✅ Configured Spring Data JPA, validation, and transaction management
+- ✅ Added health check endpoint and basic error handling
+- ✅ Configured Nx project for Java service with build/serve/test/lint targets
+- ✅ Added comprehensive service README with API docs, database schema, and financial workflows
+- ⏳ Update PROJECT_STATE.md after completion
 - ✅ Created TypeScript/Express service structure with Mongoose MongoDB integration
 - ✅ Implemented product CRUD operations with variants, inventory, and specifications
 - ✅ Added comprehensive product types with categories, brands, pricing, and dimensions
