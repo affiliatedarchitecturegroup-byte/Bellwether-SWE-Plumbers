@@ -10,9 +10,9 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P0.2 (IN PROGRESS) |
-| **Overall Progress** | 1 / 150 iterations complete |
-| **Next Action** | Complete P0.2 — Infrastructure setup |
+| **Current Iteration** | P0.3 (NEXT TO START) |
+| **Overall Progress** | 2 / 150 iterations complete |
+| **Next Action** | Begin P0.3 — Auth service foundation |
 
 ---
 
@@ -26,11 +26,19 @@
 - ✅ Committed, pushed branch, merged PR to main
 - ✅ Updated PROJECT_STATE.md
 
+**P0.2: Infrastructure setup** (Completed April 2026)
+- ✅ Created Docker Compose with PostgreSQL, MongoDB, Redis, ClickHouse, Meilisearch, NATS, IPFS, MailHog
+- ✅ Added database initialization scripts for service-specific PostgreSQL databases
+- ✅ Created infrastructure management scripts in package.json
+- ✅ Added infra README with setup and troubleshooting guides
+- ✅ Committed, pushed branch, merged PR to main
+- ✅ Updated PROJECT_STATE.md
+
 ---
 
 ## 🔄 IN PROGRESS
 
-**P0.2: Infrastructure setup**
+*(None — ready for next iteration)*
 - ✅ Created Docker Compose for dev environment (PostgreSQL, MongoDB, Redis, ClickHouse, Meilisearch, NATS, IPFS, MailHog)
 - ✅ Added database initialization scripts
 - ✅ Created infrastructure scripts in package.json
@@ -49,11 +57,11 @@
 
 | Phase | Iterations | Complete | Remaining | % Done |
 |---|---|---|---|---|
-| Phase 0 — Foundations | 12 | 1 | 11 | 8% |
+| Phase 0 — Foundations | 12 | 2 | 10 | 17% |
 | Phase 1 — Core Platform | 48 | 0 | 48 | 0% |
 | Phase 2 — Intelligence Layer | 52 | 0 | 52 | 0% |
 | Phase 3 — Scale & Optimise | 38 | 0 | 38 | 0% |
-| **TOTAL** | **150** | **1** | **149** | **0.7%** |
+| **TOTAL** | **150** | **2** | **148** | **1.3%** |
 
 ---
 
@@ -128,11 +136,11 @@
 | Frontend | 156,000 | ~1,200 | ~0.8% |
 | Backend Services | 152,700 | 0 | 0% |
 | Smart Contracts | 7,300 | 0 | 0% |
-| Infrastructure | 10,600 | 0 | 0% |
+| Infrastructure | 10,600 | ~332 | ~3% |
 | Shared Libraries | 11,500 | 0 | 0% |
 | Testing Suite | 52,500 | 0 | 0% |
 | Documentation | 7,500 | 0 | 0% |
-| **TOTAL** | **398,100** | **~1,200** | **~0.3%** |
+| **TOTAL** | **398,100** | **~1,532** | **~0.4%** |
 
 ---
 
