@@ -10,9 +10,9 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P0.8 (NEXT TO START) |
+| **Current Iteration** | P0.8 (IN PROGRESS) |
 | **Overall Progress** | 7 / 150 iterations complete |
-| **Next Action** | Begin P0.8 — Inventory service foundation |
+| **Next Action** | Complete P0.8 — Inventory service foundation |
 
 ---
 
@@ -94,7 +94,15 @@
 
 ## 🔄 IN PROGRESS
 
-*(None — ready for next iteration)*
+**P0.8: Inventory service foundation**
+- ✅ Created Rust service structure with Axum async web framework and SQLx
+- ✅ Implemented inventory CRUD operations with PostgreSQL (inventory_db)
+- ✅ Added stock movement tracking with 6 movement types (Receive/Pick/Transfer/Adjust/Return/Damage)
+- ✅ Created inventory models with quantity/reserved/available calculations and warehouse locations
+- ✅ Added comprehensive input validation, error handling, and async operations
+- ✅ Configured Nx project for Rust service with build/serve/test/lint targets
+- ✅ Added detailed service README with API docs, database schema, and stock management workflows
+- ⏳ Update PROJECT_STATE.md after completion
 - ✅ Created Java/Spring Boot service structure with Maven and PostgreSQL
 - ✅ Implemented invoice CRUD operations with JPA entities and repositories
 - ✅ Added invoice lifecycle management with status tracking and financial calculations

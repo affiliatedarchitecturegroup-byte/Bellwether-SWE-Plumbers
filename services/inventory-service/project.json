@@ -1,0 +1,40 @@
+{
+  "name": "inventory-service",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "services/inventory-service/src",
+  "projectType": "application",
+  "tags": ["type:service", "language:rust"],
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/inventory-service && cargo build --release"
+      },
+      "outputs": ["{projectRoot}/target"]
+    },
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/inventory-service && cargo run"
+      }
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/inventory-service && cargo test"
+      }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/inventory-service && cargo clippy -- -D warnings"
+      }
+    },
+    "deps": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/inventory-service && cargo check"
+      }
+    }
+  }
+}
