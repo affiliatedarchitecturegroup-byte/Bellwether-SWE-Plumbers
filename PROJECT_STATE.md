@@ -10,9 +10,9 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P0.4 (NEXT TO START) |
+| **Current Iteration** | P0.4 (IN PROGRESS) |
 | **Overall Progress** | 3 / 150 iterations complete |
-| **Next Action** | Begin P0.4 — User service foundation |
+| **Next Action** | Complete P0.4 — User service foundation |
 
 ---
 
@@ -50,7 +50,15 @@
 
 ## 🔄 IN PROGRESS
 
-*(None — ready for next iteration)*
+**P0.4: User service foundation**
+- ✅ Created TypeScript/Express service structure with standard layout
+- ✅ Implemented user CRUD operations with PostgreSQL
+- ✅ Added Joi validation schemas for input validation
+- ✅ Created user models with addresses and preferences
+- ✅ Added Winston logging and error handling middleware
+- ✅ Configured Nx project for TypeScript service with build/serve/test targets
+- ✅ Added comprehensive service README with API docs and database schema
+- ⏳ Update PROJECT_STATE.md after completion
 - ✅ Created Go service structure with standard layout
 - ✅ Implemented JWT token handling (access/refresh)
 - ✅ Added user models with RBAC roles
