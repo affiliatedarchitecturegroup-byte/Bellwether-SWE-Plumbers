@@ -10,9 +10,9 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P0.8 (IN PROGRESS) |
-| **Overall Progress** | 7 / 150 iterations complete |
-| **Next Action** | Complete P0.8 — Inventory service foundation |
+| **Current Iteration** | P0.9 (NEXT TO START) |
+| **Overall Progress** | 8 / 150 iterations complete |
+| **Next Action** | Begin P0.9 — Notification service foundation |
 
 ---
 
@@ -90,11 +90,22 @@
 - ✅ Committed, pushed branch, merged PR to main
 - ✅ Updated PROJECT_STATE.md
 
+**P0.8: Inventory service foundation** (Completed April 2026)
+- ✅ Created Rust service structure with Axum async web framework and SQLx
+- ✅ Implemented inventory CRUD operations with PostgreSQL (inventory_db)
+- ✅ Added stock movement tracking with 6 movement types (Receive/Pick/Transfer/Adjust/Return/Damage)
+- ✅ Created inventory models with quantity/reserved/available calculations and warehouse locations
+- ✅ Added comprehensive input validation, error handling, and async operations
+- ✅ Configured Nx project for Rust service with build/serve/test/lint targets
+- ✅ Added detailed service README with API docs, database schema, and stock management workflows
+- ✅ Committed, pushed branch, merged PR to main
+- ✅ Updated PROJECT_STATE.md
+
 ---
 
 ## 🔄 IN PROGRESS
 
-**P0.8: Inventory service foundation**
+*(None — ready for next iteration)*
 - ✅ Created Rust service structure with Axum async web framework and SQLx
 - ✅ Implemented inventory CRUD operations with PostgreSQL (inventory_db)
 - ✅ Added stock movement tracking with 6 movement types (Receive/Pick/Transfer/Adjust/Return/Damage)
@@ -163,7 +174,7 @@
 
 | Phase | Iterations | Complete | Remaining | % Done |
 |---|---|---|---|---|
-| Phase 0 — Foundations | 12 | 7 | 5 | 58% |
+| Phase 0 — Foundations | 12 | 8 | 4 | 67% |
 | Phase 1 — Core Platform | 48 | 0 | 48 | 0% |
 | Phase 2 — Intelligence Layer | 52 | 0 | 52 | 0% |
 | Phase 3 — Scale & Optimise | 38 | 0 | 38 | 0% |
@@ -196,7 +207,7 @@
 | job-service | Rust | 🟡 In progress | PostgreSQL | — |
 | ecommerce-service | TypeScript | 🟡 In progress | MongoDB | — |
 | erp-service | Java | 🟡 In progress | PostgreSQL | — |
-| inventory-service | Rust | ⚪ Not started | PostgreSQL | — |
+| inventory-service | Rust | 🟡 In progress | PostgreSQL | — |
 | notification-service | Go | ⚪ Not started | Redis | — |
 | workflow-service | Elixir | ⚪ Not started | PostgreSQL | — |
 | messaging-service | Elixir | ⚪ Not started | PostgreSQL+Redis | — |
@@ -240,13 +251,13 @@
 | Category | Target SLOC | Written | % |
 |---|---|---|---|
 | Frontend | 156,000 | ~1,200 | ~0.8% |
-| Backend Services | 152,700 | ~4,242 | ~2.8% |
+| Backend Services | 152,700 | ~5,153 | ~3.4% |
 | Smart Contracts | 7,300 | 0 | 0% |
 | Infrastructure | 10,600 | ~332 | ~3% |
 | Shared Libraries | 11,500 | 0 | 0% |
 | Testing Suite | 52,500 | 0 | 0% |
 | Documentation | 7,500 | 0 | 0% |
-| **TOTAL** | **398,100** | **~5,774** | **~1.4%** |
+| **TOTAL** | **398,100** | **~6,685** | **~1.7%** |
 
 ---
 
