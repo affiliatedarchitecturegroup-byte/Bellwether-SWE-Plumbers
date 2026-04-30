@@ -10,9 +10,9 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P0.5 (IN PROGRESS) |
-| **Overall Progress** | 4 / 150 iterations complete |
-| **Next Action** | Complete P0.5 — Job service foundation |
+| **Current Iteration** | P0.6 (NEXT TO START) |
+| **Overall Progress** | 5 / 150 iterations complete |
+| **Next Action** | Begin P0.6 — Ecommerce service foundation |
 
 ---
 
@@ -57,11 +57,21 @@
 - ✅ Committed, pushed branch, merged PR to main
 - ✅ Updated PROJECT_STATE.md
 
+**P0.5: Job service foundation** (Completed April 2026)
+- ✅ Created Rust service structure with Axum async web framework and SQLx
+- ✅ Implemented job CRUD operations with PostgreSQL (jobs_db) and full state machine
+- ✅ Added job models with priority levels (Low/Medium/High/Urgent), scheduling, cost tracking
+- ✅ Created comprehensive input validation, error handling, and async operations
+- ✅ Configured Nx project for Rust service with build/serve/test/lint targets
+- ✅ Added detailed service README with API docs, database schema, and state machine
+- ✅ Committed, pushed branch, merged PR to main
+- ✅ Updated PROJECT_STATE.md
+
 ---
 
 ## 🔄 IN PROGRESS
 
-**P0.5: Job service foundation**
+*(None — ready for next iteration)*
 - ✅ Created Rust service structure with Axum async web framework
 - ✅ Implemented job CRUD operations with PostgreSQL (jobs_db)
 - ✅ Added job state machine with 8 status transitions (DRAFT to CLOSED)
@@ -105,7 +115,7 @@
 
 | Phase | Iterations | Complete | Remaining | % Done |
 |---|---|---|---|---|
-| Phase 0 — Foundations | 12 | 4 | 8 | 33% |
+| Phase 0 — Foundations | 12 | 5 | 7 | 42% |
 | Phase 1 — Core Platform | 48 | 0 | 48 | 0% |
 | Phase 2 — Intelligence Layer | 52 | 0 | 52 | 0% |
 | Phase 3 — Scale & Optimise | 38 | 0 | 38 | 0% |
@@ -135,7 +145,7 @@
 |---|---|---|---|---|
 | auth-service | Go | 🟡 In progress | PostgreSQL | — |
 | user-service | TypeScript | 🟡 In progress | PostgreSQL | — |
-| job-service | Rust | ⚪ Not started | PostgreSQL | — |
+| job-service | Rust | 🟡 In progress | PostgreSQL | — |
 | ecommerce-service | TypeScript | ⚪ Not started | MongoDB | — |
 | erp-service | Java | ⚪ Not started | PostgreSQL | — |
 | inventory-service | Rust | ⚪ Not started | PostgreSQL | — |
@@ -182,13 +192,13 @@
 | Category | Target SLOC | Written | % |
 |---|---|---|---|
 | Frontend | 156,000 | ~1,200 | ~0.8% |
-| Backend Services | 152,700 | ~1,551 | ~1.0% |
+| Backend Services | 152,700 | ~2,293 | ~1.5% |
 | Smart Contracts | 7,300 | 0 | 0% |
 | Infrastructure | 10,600 | ~332 | ~3% |
 | Shared Libraries | 11,500 | 0 | 0% |
 | Testing Suite | 52,500 | 0 | 0% |
 | Documentation | 7,500 | 0 | 0% |
-| **TOTAL** | **398,100** | **~3,083** | **~0.8%** |
+| **TOTAL** | **398,100** | **~3,825** | **~1.0%** |
 
 ---
 
