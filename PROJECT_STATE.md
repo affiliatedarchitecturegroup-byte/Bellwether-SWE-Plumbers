@@ -10,9 +10,9 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P0.7 (IN PROGRESS) |
-| **Overall Progress** | 6 / 150 iterations complete |
-| **Next Action** | Complete P0.7 — ERP service foundation |
+| **Current Iteration** | P0.8 (NEXT TO START) |
+| **Overall Progress** | 7 / 150 iterations complete |
+| **Next Action** | Begin P0.8 — Inventory service foundation |
 
 ---
 
@@ -78,11 +78,23 @@
 - ✅ Committed, pushed branch, merged PR to main
 - ✅ Updated PROJECT_STATE.md
 
+**P0.7: ERP service foundation** (Completed April 2026)
+- ✅ Created Java/Spring Boot service structure with Maven and PostgreSQL (erp_db)
+- ✅ Implemented invoice CRUD operations with JPA entities, repositories, services, controllers
+- ✅ Added invoice lifecycle management with status tracking (DRAFT/SENT/OVERDUE/PAID/CANCELLED)
+- ✅ Created DTOs for API responses and service layer separation with BigDecimal precision
+- ✅ Configured Spring Data JPA, Bean Validation, and transaction management
+- ✅ Added health check endpoint and basic error handling with proper HTTP responses
+- ✅ Configured Nx project for Java service with build/serve/test/lint Maven targets
+- ✅ Added comprehensive service README with API docs, database schema, and financial workflows
+- ✅ Committed, pushed branch, merged PR to main
+- ✅ Updated PROJECT_STATE.md
+
 ---
 
 ## 🔄 IN PROGRESS
 
-**P0.7: ERP service foundation**
+*(None — ready for next iteration)*
 - ✅ Created Java/Spring Boot service structure with Maven and PostgreSQL
 - ✅ Implemented invoice CRUD operations with JPA entities and repositories
 - ✅ Added invoice lifecycle management with status tracking and financial calculations
@@ -143,7 +155,7 @@
 
 | Phase | Iterations | Complete | Remaining | % Done |
 |---|---|---|---|---|
-| Phase 0 — Foundations | 12 | 6 | 6 | 50% |
+| Phase 0 — Foundations | 12 | 7 | 5 | 58% |
 | Phase 1 — Core Platform | 48 | 0 | 48 | 0% |
 | Phase 2 — Intelligence Layer | 52 | 0 | 52 | 0% |
 | Phase 3 — Scale & Optimise | 38 | 0 | 38 | 0% |
@@ -175,7 +187,7 @@
 | user-service | TypeScript | 🟡 In progress | PostgreSQL | — |
 | job-service | Rust | 🟡 In progress | PostgreSQL | — |
 | ecommerce-service | TypeScript | 🟡 In progress | MongoDB | — |
-| erp-service | Java | ⚪ Not started | PostgreSQL | — |
+| erp-service | Java | 🟡 In progress | PostgreSQL | — |
 | inventory-service | Rust | ⚪ Not started | PostgreSQL | — |
 | notification-service | Go | ⚪ Not started | Redis | — |
 | workflow-service | Elixir | ⚪ Not started | PostgreSQL | — |
@@ -220,13 +232,13 @@
 | Category | Target SLOC | Written | % |
 |---|---|---|---|
 | Frontend | 156,000 | ~1,200 | ~0.8% |
-| Backend Services | 152,700 | ~3,413 | ~2.2% |
+| Backend Services | 152,700 | ~4,242 | ~2.8% |
 | Smart Contracts | 7,300 | 0 | 0% |
 | Infrastructure | 10,600 | ~332 | ~3% |
 | Shared Libraries | 11,500 | 0 | 0% |
 | Testing Suite | 52,500 | 0 | 0% |
 | Documentation | 7,500 | 0 | 0% |
-| **TOTAL** | **398,100** | **~4,945** | **~1.2%** |
+| **TOTAL** | **398,100** | **~5,774** | **~1.4%** |
 
 ---
 
