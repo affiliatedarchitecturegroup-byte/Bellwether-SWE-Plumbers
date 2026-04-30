@@ -10,9 +10,9 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P0.9 (NEXT TO START) |
+| **Current Iteration** | P0.9 (IN PROGRESS) |
 | **Overall Progress** | 8 / 150 iterations complete |
-| **Next Action** | Begin P0.9 — Notification service foundation |
+| **Next Action** | Complete P0.9 — Notification service foundation |
 
 ---
 
@@ -105,7 +105,15 @@
 
 ## 🔄 IN PROGRESS
 
-*(None — ready for next iteration)*
+**P0.9: Notification service foundation**
+- ✅ Created Go service structure with standard layout (cmd/, internal/, pkg/)
+- ✅ Implemented multi-channel notification models (email/SMS/push/in-app) with status tracking
+- ✅ Added notification types for business events (job_assigned, invoice_sent, low_stock, etc.)
+- ✅ Created notification handlers with RESTful API endpoints and queue management
+- ✅ Implemented email/SMS/push provider packages with configuration support
+- ✅ Configured Nx project for Go service with build/serve/test/lint targets
+- ✅ Added comprehensive service README with API docs, database schema, and multi-channel workflows
+- ⏳ Update PROJECT_STATE.md after completion
 - ✅ Created Rust service structure with Axum async web framework and SQLx
 - ✅ Implemented inventory CRUD operations with PostgreSQL (inventory_db)
 - ✅ Added stock movement tracking with 6 movement types (Receive/Pick/Transfer/Adjust/Return/Damage)

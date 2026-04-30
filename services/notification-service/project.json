@@ -1,0 +1,40 @@
+{
+  "name": "notification-service",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "services/notification-service",
+  "projectType": "application",
+  "tags": ["type:service", "language:go"],
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/notification-service && go build -o dist/notification-service ./cmd"
+      },
+      "outputs": ["{projectRoot}/target"]
+    },
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/notification-service && go run ./cmd"
+      }
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/notification-service && go test ./..."
+      }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/notification-service && golangci-lint run"
+      }
+    },
+    "deps": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/notification-service && go mod tidy"
+      }
+    }
+  }
+}
