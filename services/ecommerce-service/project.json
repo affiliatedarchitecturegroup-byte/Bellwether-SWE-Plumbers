@@ -1,0 +1,42 @@
+{
+  "name": "ecommerce-service",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "services/ecommerce-service/src",
+  "projectType": "application",
+  "tags": ["type:service", "language:typescript"],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{projectRoot}/dist"],
+      "options": {
+        "main": "services/ecommerce-service/src/index.ts",
+        "tsConfig": "services/ecommerce-service/tsconfig.json",
+        "outputPath": "services/ecommerce-service/dist"
+      }
+    },
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/ecommerce-service && npm run dev"
+      }
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/ecommerce-service && npm run test"
+      }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/ecommerce-service && npm run lint"
+      }
+    },
+    "deps": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/ecommerce-service && npm install"
+      }
+    }
+  }
+}

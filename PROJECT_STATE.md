@@ -10,9 +10,9 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P0.6 (NEXT TO START) |
+| **Current Iteration** | P0.6 (IN PROGRESS) |
 | **Overall Progress** | 5 / 150 iterations complete |
-| **Next Action** | Begin P0.6 — Ecommerce service foundation |
+| **Next Action** | Complete P0.6 — Ecommerce service foundation |
 
 ---
 
@@ -71,7 +71,15 @@
 
 ## 🔄 IN PROGRESS
 
-*(None — ready for next iteration)*
+**P0.6: Ecommerce service foundation**
+- ✅ Created TypeScript/Express service structure with Mongoose MongoDB integration
+- ✅ Implemented product CRUD operations with variants, inventory, and specifications
+- ✅ Added comprehensive product types with categories, brands, pricing, and dimensions
+- ✅ Created Joi validation schemas for product creation and updates
+- ✅ Added Winston logging, error handling, and database connection management
+- ✅ Configured Nx project for TypeScript service with build/serve/test/lint targets
+- ✅ Added detailed service README with API docs, database schema, and 15K SKU strategy
+- ⏳ Update PROJECT_STATE.md after completion
 - ✅ Created Rust service structure with Axum async web framework
 - ✅ Implemented job CRUD operations with PostgreSQL (jobs_db)
 - ✅ Added job state machine with 8 status transitions (DRAFT to CLOSED)
