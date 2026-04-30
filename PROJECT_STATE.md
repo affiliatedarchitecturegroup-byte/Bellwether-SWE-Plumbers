@@ -10,9 +10,9 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P0.3 (IN PROGRESS) |
-| **Overall Progress** | 2 / 150 iterations complete |
-| **Next Action** | Complete P0.3 — Auth service foundation |
+| **Current Iteration** | P0.4 (NEXT TO START) |
+| **Overall Progress** | 3 / 150 iterations complete |
+| **Next Action** | Begin P0.4 — User service foundation |
 
 ---
 
@@ -34,11 +34,23 @@
 - ✅ Committed, pushed branch, merged PR to main
 - ✅ Updated PROJECT_STATE.md
 
+**P0.3: Auth service foundation** (Completed April 2026)
+- ✅ Created Go service structure with standard layout (cmd/, internal/, pkg/)
+- ✅ Implemented JWT authentication with access/refresh token pattern
+- ✅ Added user models with RBAC roles (admin, manager, technician, client, trade, retail)
+- ✅ Created auth handlers for register, login, profile, refresh, logout endpoints
+- ✅ Added authentication middleware for protected routes
+- ✅ Implemented bcrypt password hashing utilities
+- ✅ Configured Nx project for Go service with build/serve/test/lint targets
+- ✅ Added comprehensive service README with API docs and setup instructions
+- ✅ Committed, pushed branch, merged PR to main
+- ✅ Updated PROJECT_STATE.md
+
 ---
 
 ## 🔄 IN PROGRESS
 
-**P0.3: Auth service foundation**
+*(None — ready for next iteration)*
 - ✅ Created Go service structure with standard layout
 - ✅ Implemented JWT token handling (access/refresh)
 - ✅ Added user models with RBAC roles
@@ -66,7 +78,7 @@
 
 | Phase | Iterations | Complete | Remaining | % Done |
 |---|---|---|---|---|
-| Phase 0 — Foundations | 12 | 2 | 10 | 17% |
+| Phase 0 — Foundations | 12 | 3 | 9 | 25% |
 | Phase 1 — Core Platform | 48 | 0 | 48 | 0% |
 | Phase 2 — Intelligence Layer | 52 | 0 | 52 | 0% |
 | Phase 3 — Scale & Optimise | 38 | 0 | 38 | 0% |
@@ -94,7 +106,7 @@
 
 | Service | Language | Status | DB | Tests |
 |---|---|---|---|---|
-| auth-service | Go | ⚪ Not started | PostgreSQL | — |
+| auth-service | Go | 🟡 In progress | PostgreSQL | — |
 | user-service | TypeScript | ⚪ Not started | PostgreSQL | — |
 | job-service | Rust | ⚪ Not started | PostgreSQL | — |
 | ecommerce-service | TypeScript | ⚪ Not started | MongoDB | — |
@@ -143,13 +155,13 @@
 | Category | Target SLOC | Written | % |
 |---|---|---|---|
 | Frontend | 156,000 | ~1,200 | ~0.8% |
-| Backend Services | 152,700 | 0 | 0% |
+| Backend Services | 152,700 | ~539 | ~0.4% |
 | Smart Contracts | 7,300 | 0 | 0% |
 | Infrastructure | 10,600 | ~332 | ~3% |
 | Shared Libraries | 11,500 | 0 | 0% |
 | Testing Suite | 52,500 | 0 | 0% |
 | Documentation | 7,500 | 0 | 0% |
-| **TOTAL** | **398,100** | **~1,532** | **~0.4%** |
+| **TOTAL** | **398,100** | **~2,071** | **~0.5%** |
 
 ---
 
