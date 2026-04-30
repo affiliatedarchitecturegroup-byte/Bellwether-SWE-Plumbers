@@ -1,10 +1,10 @@
-# Active Context: Next.js Starter Template
+# Active Context: Bellwether SWE Plumbers Web Application
 
 ## Current State
 
-**Template Status**: ✅ Ready for development
+**Application Status**: 🚧 Preparing development environment
 
-The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. It's ready for AI-assisted expansion to build any type of application.
+The Bellwether SWE Plumbers web application is being set up on a Next.js 16 foundation. Ready to implement plumbing service features based on provided specifications.
 
 ## Recently Completed
 
@@ -12,76 +12,55 @@ The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. I
 - [x] TypeScript configuration with strict mode
 - [x] Tailwind CSS 4 integration
 - [x] ESLint configuration
-- [x] Memory bank documentation
-- [x] Recipe system for common features
+- [x] Memory bank updated for Bellwether SWE Plumbers
+- [ ] Implement service booking system
+- [ ] Add customer management features
+- [ ] Set up admin dashboard
 
 ## Current Structure
 
 | File/Directory | Purpose | Status |
 |----------------|---------|--------|
-| `src/app/page.tsx` | Home page | ✅ Ready |
-| `src/app/layout.tsx` | Root layout | ✅ Ready |
+| `src/app/page.tsx` | Home page | ✅ Ready (needs branding) |
+| `src/app/layout.tsx` | Root layout | ✅ Ready (needs branding) |
 | `src/app/globals.css` | Global styles | ✅ Ready |
-| `.kilocode/` | AI context & recipes | ✅ Ready |
+| `.kilocode/` | AI context & recipes | ✅ Updated |
 
 ## Current Focus
 
-The template is ready. Next steps depend on user requirements:
+Preparing for Bellwether SWE Plumbers application development:
 
-1. What type of application to build
-2. What features are needed
-3. Design/branding preferences
+1. Review detailed requirements from Dropbox link
+2. Implement core service booking functionality
+3. Set up customer and admin portals
+4. Integrate payment and scheduling systems
 
 ## Quick Start Guide
 
-### To add a new page:
+### Key Development Areas:
 
-Create a file at `src/app/[route]/page.tsx`:
-```tsx
-export default function NewPage() {
-  return <div>New page content</div>;
-}
-```
-
-### To add components:
-
-Create `src/components/` directory and add components:
-```tsx
-// src/components/ui/Button.tsx
-export function Button({ children }: { children: React.ReactNode }) {
-  return <button className="px-4 py-2 bg-blue-600 text-white rounded">{children}</button>;
-}
-```
-
-### To add a database:
-
-Follow `.kilocode/recipes/add-database.md`
-
-### To add API routes:
-
-Create `src/app/api/[route]/route.ts`:
-```tsx
-import { NextResponse } from "next/server";
-
-export async function GET() {
-  return NextResponse.json({ message: "Hello" });
-}
-```
+1. **Service Booking**: Implement online booking system
+2. **Customer Portal**: Account management and service history
+3. **Admin Dashboard**: Service scheduling and management
+4. **Payment Integration**: Secure payment processing
+5. **Branding**: Apply Bellwether SWE Plumbers branding
 
 ## Available Recipes
 
 | Recipe | File | Use Case |
 |--------|------|----------|
-| Add Database | `.kilocode/recipes/add-database.md` | Data persistence with Drizzle + SQLite |
+| Add Database | `.kilocode/recipes/add-database.md` | Customer and service data persistence |
 
-## Pending Improvements
+## Pending Features
 
-- [ ] Add more recipes (auth, email, etc.)
-- [ ] Add example components
-- [ ] Add testing setup recipe
+- [ ] Service booking and scheduling
+- [ ] Customer account management
+- [ ] Admin service dashboard
+- [ ] Payment processing
+- [ ] Service area mapping
 
 ## Session History
 
 | Date | Changes |
 |------|---------|
-| Initial | Template created with base setup |
+| 2026-04-30 | Updated memory bank for Bellwether SWE Plumbers application |

@@ -1,4 +1,4 @@
-# Project Brief: Next.js Starter Template
+# Project Brief: Bellwether SWE Plumbers Web Application
 
 ## Purpose
 
@@ -6,43 +6,48 @@ This is a minimal Next.js starter template designed for AI-assisted development.
 
 ## Target Users
 
-- Developers wanting a clean Next.js starting point
-- Users building applications through AI-assisted coding
-- Teams needing a standardized, modern Next.js setup
+- Bellwether SWE team members
+- Plumbing service customers
+- Administrators managing service operations
 
 ## Core Use Case
 
-Users describe what they want to build to an AI assistant, which then expands this template by:
+The application provides:
 
-1. Adding components and pages as needed
-2. Installing additional dependencies
-3. Setting up databases, authentication, etc. using recipes
-4. Customizing styling and branding
+1. Public-facing plumbing services information and booking
+2. Customer service management and tracking
+3. Administrative tools for service operations
+4. Integration with business systems
 
 ## Key Requirements
 
 ### Must Have
 
-- Modern Next.js 16 setup with App Router
-- TypeScript for type safety
-- Tailwind CSS 4 for styling
-- ESLint for code quality
-- Clean, minimal starting structure
-- Bun as package manager
+- Service booking and scheduling system
+- Customer management portal
+- Service history and tracking
+- Payment integration
+- Mobile-responsive design
+- Secure authentication
 
 ### Nice to Have
 
-- Recipe system for common additions (database, auth)
-- Memory bank for AI context persistence
-- Clear development guidelines
+- Real-time notifications
+- Service area mapping
+- Emergency service priority
+- Inventory management
+- Analytics dashboard
 
 ## Success Metrics
 
-- Clean, zero-error TypeScript setup
-- Passing lint and type checks
+- Streamlined service booking process
+- Positive customer feedback
+- Efficient service delivery
+- Secure data handling
 
 ## Constraints
 
-- Minimal dependencies by default
-- Framework: Next.js 16 + React 19 + Tailwind CSS 4
-- Package manager: Bun
+- Must comply with plumbing industry regulations
+- Secure handling of customer data
+- 24/7 service availability requirements
+- Mobile-first responsive design

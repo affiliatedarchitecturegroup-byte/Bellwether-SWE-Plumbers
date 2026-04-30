@@ -1,44 +1,43 @@
-# Product Context: Next.js Starter Template
+# Product Context: Bellwether SWE Plumbers Web Application
 
 ## Why This Template Exists
 
-Starting a new Next.js project involves boilerplate setup, configuration decisions, and establishing patterns. This template provides a clean, opinionated starting point that eliminates setup friction and establishes best practices from the start. It's optimized for AI-assisted development, where an AI can quickly extend the template based on user requirements.
+Bellwether SWE Plumbers provides professional plumbing services. The web application serves as the digital interface for customers to book services, track work progress, and manage their accounts, while providing administrative tools for efficient service operations.
 
 ## Problems It Solves
 
-1. **Setup Time**: Eliminates boilerplate configuration (TypeScript, Tailwind, ESLint)
-2. **Decision Fatigue**: Pre-made choices for tooling and patterns
-3. **AI Context**: Memory bank provides persistent context for AI assistants
-4. **Extensibility**: Recipe system for adding common features
-5. **Consistency**: Standardized project structure and conventions
+1. **Customer Convenience**: Easy online booking and service tracking
+2. **Operational Efficiency**: Streamlined service management and scheduling
+3. **Trust Building**: Transparent pricing and service history
+4. **Accessibility**: Available 24/7 for customer needs
+5. **Professional Image**: Modern, responsive web presence
 
 ## How It Should Work (User Flow)
 
-1. User starts with this template
-2. User describes what they want to build to AI assistant
-3. AI adds pages, components, and features as needed
-4. AI uses recipes for common additions (database, auth)
-5. User previews changes via hot reload
-6. Iterate until satisfied
-7. Deploy
+1. Customer browses services and selects booking
+2. Customer provides service details and location
+3. System schedules service and sends confirmation
+4. Technician arrives and completes work
+5. Customer receives invoice and payment options
+6. Customer can track service history and provide feedback
 
 ## Key User Experience Goals
 
-- **Zero to Feature Fast**: Get building immediately, no setup required
-- **AI-Friendly**: Memory bank and recipes make AI assistance effective
-- **Flexible Foundation**: Can become any type of application
-- **Best Practices Built-In**: TypeScript strict mode, ESLint, clean structure
+- **Reliable Service**: Professional plumbing solutions
+- **Customer-Centric**: Easy booking and transparent communication
+- **Efficient Operations**: Tools for managing service delivery
+- **Trustworthy**: Secure data handling and professional presentation
 
 ## What This Template Provides
 
-1. **Clean App Structure**: Single page ready for expansion
-2. **Type Safety**: Full TypeScript setup with strict mode
-3. **Modern Styling**: Tailwind CSS 4 ready to use
-4. **Code Quality**: ESLint configured
-5. **Extensibility**: Recipe system for common features
+1. **Service Catalog**: Comprehensive plumbing services
+2. **Booking System**: Online scheduling and management
+3. **Customer Portal**: Account management and service history
+4. **Admin Dashboard**: Service operations and analytics
+5. **Payment Integration**: Secure online payments
 
 ## Integration Points
 
-- **Database**: Use add-database recipe for Drizzle + SQLite
-- **Styling**: Tailwind CSS pre-configured
+- **Database**: Customer and service data management
+- **Styling**: Professional, accessible design
 - **AI Assistance**: Memory bank for context persistence
