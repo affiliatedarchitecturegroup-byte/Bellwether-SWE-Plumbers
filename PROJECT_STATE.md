@@ -10,9 +10,9 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P0.3 (NEXT TO START) |
+| **Current Iteration** | P0.3 (IN PROGRESS) |
 | **Overall Progress** | 2 / 150 iterations complete |
-| **Next Action** | Begin P0.3 — Auth service foundation |
+| **Next Action** | Complete P0.3 — Auth service foundation |
 
 ---
 
@@ -38,7 +38,16 @@
 
 ## 🔄 IN PROGRESS
 
-*(None — ready for next iteration)*
+**P0.3: Auth service foundation**
+- ✅ Created Go service structure with standard layout
+- ✅ Implemented JWT token handling (access/refresh)
+- ✅ Added user models with RBAC roles
+- ✅ Created auth handlers with endpoint stubs
+- ✅ Added auth middleware for protected routes
+- ✅ Created password hashing utilities
+- ✅ Added Nx project configuration for Go service
+- ✅ Created service README with API documentation
+- ⏳ Update PROJECT_STATE.md after completion
 - ✅ Created Docker Compose for dev environment (PostgreSQL, MongoDB, Redis, ClickHouse, Meilisearch, NATS, IPFS, MailHog)
 - ✅ Added database initialization scripts
 - ✅ Created infrastructure scripts in package.json
