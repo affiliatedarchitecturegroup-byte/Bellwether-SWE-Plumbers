@@ -10,9 +10,9 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P0.4 (IN PROGRESS) |
-| **Overall Progress** | 3 / 150 iterations complete |
-| **Next Action** | Complete P0.4 — User service foundation |
+| **Current Iteration** | P0.5 (NEXT TO START) |
+| **Overall Progress** | 4 / 150 iterations complete |
+| **Next Action** | Begin P0.5 — Job service foundation |
 
 ---
 
@@ -46,11 +46,22 @@
 - ✅ Committed, pushed branch, merged PR to main
 - ✅ Updated PROJECT_STATE.md
 
+**P0.4: User service foundation** (Completed April 2026)
+- ✅ Created TypeScript/Express service structure with controllers, models, middleware, routes
+- ✅ Implemented user CRUD operations with PostgreSQL (users_db)
+- ✅ Added Joi validation schemas for create/update user requests
+- ✅ Created user types with addresses, preferences, and response interfaces
+- ✅ Added Winston structured logging and comprehensive error handling
+- ✅ Configured Nx project for TypeScript service with build/serve/test/lint targets
+- ✅ Added detailed service README with API docs, database schema, and examples
+- ✅ Committed, pushed branch, merged PR to main
+- ✅ Updated PROJECT_STATE.md
+
 ---
 
 ## 🔄 IN PROGRESS
 
-**P0.4: User service foundation**
+*(None — ready for next iteration)*
 - ✅ Created TypeScript/Express service structure with standard layout
 - ✅ Implemented user CRUD operations with PostgreSQL
 - ✅ Added Joi validation schemas for input validation
@@ -86,7 +97,7 @@
 
 | Phase | Iterations | Complete | Remaining | % Done |
 |---|---|---|---|---|
-| Phase 0 — Foundations | 12 | 3 | 9 | 25% |
+| Phase 0 — Foundations | 12 | 4 | 8 | 33% |
 | Phase 1 — Core Platform | 48 | 0 | 48 | 0% |
 | Phase 2 — Intelligence Layer | 52 | 0 | 52 | 0% |
 | Phase 3 — Scale & Optimise | 38 | 0 | 38 | 0% |
@@ -115,7 +126,7 @@
 | Service | Language | Status | DB | Tests |
 |---|---|---|---|---|
 | auth-service | Go | 🟡 In progress | PostgreSQL | — |
-| user-service | TypeScript | ⚪ Not started | PostgreSQL | — |
+| user-service | TypeScript | 🟡 In progress | PostgreSQL | — |
 | job-service | Rust | ⚪ Not started | PostgreSQL | — |
 | ecommerce-service | TypeScript | ⚪ Not started | MongoDB | — |
 | erp-service | Java | ⚪ Not started | PostgreSQL | — |
@@ -163,13 +174,13 @@
 | Category | Target SLOC | Written | % |
 |---|---|---|---|
 | Frontend | 156,000 | ~1,200 | ~0.8% |
-| Backend Services | 152,700 | ~539 | ~0.4% |
+| Backend Services | 152,700 | ~1,551 | ~1.0% |
 | Smart Contracts | 7,300 | 0 | 0% |
 | Infrastructure | 10,600 | ~332 | ~3% |
 | Shared Libraries | 11,500 | 0 | 0% |
 | Testing Suite | 52,500 | 0 | 0% |
 | Documentation | 7,500 | 0 | 0% |
-| **TOTAL** | **398,100** | **~2,071** | **~0.5%** |
+| **TOTAL** | **398,100** | **~3,083** | **~0.8%** |
 
 ---
 
