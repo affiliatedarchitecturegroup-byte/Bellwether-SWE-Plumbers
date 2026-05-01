@@ -11,9 +11,9 @@
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
 | **Current Phase** | Phase 1 — Core Platform |
-| **Current Iteration** | P1.4 (NEXT TO START) |
+| **Current Iteration** | P1.4 (IN PROGRESS) |
 | **Overall Progress** | 15 / 150 iterations complete |
-| **Next Action** | Begin P1.4 — User management integration |
+| **Next Action** | Complete P1.4 — User management integration |
 
 ---
 
@@ -181,7 +181,13 @@
 
 ## 🔄 IN PROGRESS
 
-*(None — ready for next iteration)*
+**P1.4: User management integration**
+- ✅ Connected user-service to PostgreSQL database (users_db) with full user CRUD operations
+- ✅ Added JWT authentication middleware for protected user endpoints
+- ✅ Implemented user profile management with addresses, preferences, and extended user data
+- ✅ Created database connection pooling and proper error handling in user service
+- ✅ Integrated Kong routing with JWT validation for user management endpoints
+- ⏳ Update PROJECT_STATE.md after completion
 - ✅ Implemented complete user registration and login with PostgreSQL database integration
 - ✅ Added password hashing with bcrypt and JWT token generation/validation
 - ✅ Created repository layer for user CRUD operations and service layer for auth business logic

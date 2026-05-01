@@ -188,8 +188,8 @@ export class UserController {
 
   async getCurrentUser(req: Request, res: Response): Promise<void> {
     try {
-      // This would be set by auth middleware
-      const userId = (req as any).user?.id;
+      // Extract user ID from JWT token (set by auth middleware)
+      const userId = req.user?.user_id;
 
       if (!userId) {
         res.status(401).json({ error: 'Unauthorized' });
