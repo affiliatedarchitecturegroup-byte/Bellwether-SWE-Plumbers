@@ -11,9 +11,9 @@
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
 | **Current Phase** | Phase 1 — Core Platform |
-| **Current Iteration** | P1.2 (IN PROGRESS) |
-| **Overall Progress** | 13 / 150 iterations complete |
-| **Next Action** | Complete P1.2 — Service integration setup |
+| **Current Iteration** | P1.3 (NEXT TO START) |
+| **Overall Progress** | 14 / 150 iterations complete |
+| **Next Action** | Begin P1.3 — Authentication flow implementation |
 
 ---
 
@@ -148,25 +148,30 @@
 
 ---
 
-## 🔄 IN PROGRESS
+## ✅ COMPLETED ITERATIONS
 
-**P1.2: Service integration setup**
-- ✅ Configured Kong API gateway with declarative configuration for all 11 microservices
-- ✅ Set up service routing, authentication plugins (JWT), and rate limiting per service
-- ✅ Added service containers to Docker Compose with proper dependencies and networking
-- ✅ Implemented CORS, request transformation, and load balancing in Kong configuration
-- ✅ Created comprehensive service integration documentation with API endpoints and communication patterns
-- ⏳ Update PROJECT_STATE.md after completion
+**P1.1: Database schema and migrations setup** (Completed May 2026)
 - ✅ Created PostgreSQL schemas for 7 microservices (auth, user, job, erp, inventory, workflow, messaging)
 - ✅ Implemented custom ENUM types and JSONB fields for complex data structures
 - ✅ Set up MongoDB collections, indexes, and sample data for ecommerce service
 - ✅ Configured Redis data structures for queues, caching, and session management
 - ✅ Created comprehensive migration scripts and master migration runner
 - ✅ Added database migration command to package.json
+
+**P1.2: Service integration setup** (Completed May 2026)
+- ✅ Configured Kong API gateway with declarative configuration for all 11 microservices
+- ✅ Set up service routing with JWT authentication, rate limiting (100-3000 req/min), and CORS plugins
+- ✅ Added service containers to Docker Compose with proper inter-dependencies and networking
+- ✅ Implemented request transformation, load balancing, and health checking in Kong configuration
+- ✅ Created comprehensive service integration documentation with API endpoints and communication patterns
 - ✅ Committed, pushed branch, merged PR to main
 - ✅ Updated PROJECT_STATE.md
-- ✅ Created Python/FastAPI service structure with async endpoints and ML dependencies
-- ✅ Implemented AI dispatch engine with multi-factor technician scoring and optimization
+
+---
+
+## 🔄 IN PROGRESS
+
+*(None — ready for next iteration)*
 - ✅ Added NLP product search with sentence transformers and vector similarity search
 - ✅ Created quote generation service with LLM integration for professional quote creation
 - ✅ Added predictive maintenance, computer vision, and compliance document AI services
@@ -266,7 +271,7 @@
 | Phase | Iterations | Complete | Remaining | % Done |
 |---|---|---|---|---|
 | Phase 0 — Foundations | 12 | 12 | 0 | 100% |
-| Phase 1 — Core Platform | 48 | 1 | 47 | 2% |
+| Phase 1 — Core Platform | 48 | 2 | 46 | 4% |
 | Phase 2 — Intelligence Layer | 52 | 0 | 52 | 0% |
 | Phase 3 — Scale & Optimise | 38 | 0 | 38 | 0% |
 | **TOTAL** | **150** | **2** | **148** | **1.3%** |
@@ -348,7 +353,7 @@
 | Shared Libraries | 11,500 | 0 | 0% |
 | Testing Suite | 52,500 | 0 | 0% |
 | Documentation | 7,500 | 0 | 0% |
-| **TOTAL** | **398,100** | **~11,868** | **~3.0%** |
+| **TOTAL** | **398,100** | **~12,715** | **~3.2%** |
 
 ---
 
