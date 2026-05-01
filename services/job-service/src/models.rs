@@ -124,6 +124,67 @@ impl From<Job> for JobResponse {
     }
 }
 
+#[derive(Debug, Clone, Serialize, Deserialize, Validate)]
+pub struct ScheduleJobRequest {
+    pub technician_id: Uuid,
+    #[validate(range(min = 0.1, max = 24.0))]
+    pub estimated_duration_hours: f32,
+    pub scheduled_at: DateTime<Utc>,
+    pub notes: Option<String>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize, Validate)]
+pub struct AssignTechnicianRequest {
+    pub technician_id: Uuid,
+    pub notes: Option<String>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize, Validate)]
+pub struct DispatchJobRequest {
+    #[validate(length(min = 1))]
+    pub title: String,
+    #[validate(length(min = 1, max = 2000))]
+    pub description: String,
+    #[validate(length(min = 1))]
+    pub priority: String,
+    pub customer_id: Uuid,
+    pub address: serde_json::Value,
+    #[validate(range(min = 0.1, max = 24.0))]
+    pub estimated_duration_hours: f32,
+    pub scheduled_at: Option<DateTime<Utc>>,
+    #[validate(range(min = 0.0))]
+    pub total_cost: Option<f64>,
+    pub notes: Option<String>,
+    pub required_skills: Option<Vec<String>>,
+    pub urgency: Option<String>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct DispatchResponse {
+    pub job: JobResponse,
+    pub technician_id: Option<Uuid>,
+    pub technician_name: Option<String>,
+    pub confidence_score: Option<f32>,
+    pub estimated_arrival: Option<DateTime<Utc>>,
+    pub reasoning: Option<Vec<String>>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct AvailableSlot {
+    pub start_time: DateTime<Utc>,
+    pub end_time: DateTime<Utc>,
+    pub technician_id: Uuid,
+    pub technician_name: String,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize, Validate)]
+pub struct AvailableSlotsRequest {
+    pub date: chrono::NaiveDate,
+    pub duration_hours: f32,
+    pub required_skills: Option<Vec<String>>,
+    pub location: Option<serde_json::Value>,
+}
+
 #[derive(Debug, thiserror::Error)]
 pub enum JobError {
     #[error("Job not found")]

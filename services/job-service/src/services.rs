@@ -1,14 +1,23 @@
-use crate::models::{CreateJobRequest, Job, JobError, JobStatus, Priority, UpdateJobRequest};
+use crate::models::{CreateJobRequest, DispatchJobRequest, DispatchResponse, Job, JobError, JobResponse, JobStatus, Priority, UpdateJobRequest};
+use reqwest::Client;
+use serde_json::json;
 use sqlx::PgPool;
 use uuid::Uuid;
 
 pub struct JobService {
     pool: PgPool,
+    http_client: Client,
+    ai_service_url: String,
 }
 
 impl JobService {
     pub fn new(pool: PgPool) -> Self {
-        Self { pool }
+        Self {
+            pool,
+            http_client: Client::new(),
+            ai_service_url: std::env::var("AI_SERVICE_URL")
+                .unwrap_or_else(|_| "http://localhost:8089".to_string()),
+        }
     }
 
     pub async fn validate_status_transition(
@@ -408,5 +417,194 @@ impl JobService {
         .await?;
 
         Ok(jobs)
+    }
+
+    pub async fn dispatch_job(&self, payload: DispatchJobRequest) -> Result<DispatchResponse, JobError> {
+        // First create the job
+        let create_request = CreateJobRequest {
+            title: payload.title.clone(),
+            description: payload.description.clone(),
+            priority: payload.priority.clone(),
+            customer_id: payload.customer_id,
+            address: payload.address.clone(),
+            estimated_duration_hours: Some(payload.estimated_duration_hours),
+            scheduled_at: payload.scheduled_at,
+            total_cost: payload.total_cost,
+            notes: payload.notes.clone(),
+        };
+
+        let job = self.create_job(create_request).await?;
+
+        // Prepare AI dispatch request
+        let dispatch_request = json!({
+            "required_skills": payload.required_skills.unwrap_or_default(),
+            "location": payload.address,
+            "urgency": payload.urgency.unwrap_or_else(|| "medium".to_string()),
+            "scheduled_time": payload.scheduled_at,
+            "estimated_duration_hours": payload.estimated_duration_hours
+        });
+
+        // Call AI dispatch service
+        let ai_response = match self.http_client
+            .post(&format!("{}/api/v1/ai/dispatch", self.ai_service_url))
+            .json(&dispatch_request)
+            .send()
+            .await
+        {
+            Ok(response) => {
+                if response.status().is_success() {
+                    match response.json::<serde_json::Value>().await {
+                        Ok(data) => Some(data),
+                        Err(_) => None,
+                    }
+                } else {
+                    None
+                }
+            }
+            Err(_) => None,
+        };
+
+        // Parse AI response and assign technician if available
+        let (technician_id, technician_name, confidence_score, estimated_arrival, reasoning) = if let Some(ai_data) = ai_response {
+            let tech_id = ai_data.get("technician_id")
+                .and_then(|v| v.as_str())
+                .and_then(|s| Uuid::parse_str(s).ok());
+
+            let tech_name = ai_data.get("technician_name")
+                .and_then(|v| v.as_str())
+                .map(|s| s.to_string());
+
+            let confidence = ai_data.get("confidence_score")
+                .and_then(|v| v.as_f64())
+                .map(|f| f as f32);
+
+            let arrival = ai_data.get("estimated_arrival")
+                .and_then(|v| v.as_str())
+                .and_then(|s| chrono::DateTime::parse_from_rfc3339(s).ok())
+                .map(|dt| dt.with_timezone(&chrono::Utc));
+
+            let reasoning_vec = ai_data.get("reasoning")
+                .and_then(|v| v.as_array())
+                .map(|arr| arr.iter()
+                    .filter_map(|v| v.as_str())
+                    .map(|s| s.to_string())
+                    .collect::<Vec<_>>()
+                );
+
+            (tech_id, tech_name, confidence, arrival, reasoning_vec)
+        } else {
+            (None, None, None, None, Some(vec!["AI service unavailable".to_string()]))
+        };
+
+        // Assign technician if AI provided one
+        let final_job = if let Some(tech_id) = technician_id {
+            // Schedule the job with the assigned technician
+            let scheduled_time = payload.scheduled_at
+                .unwrap_or_else(|| chrono::Utc::now() + chrono::Duration::hours(1));
+
+            match self.schedule_job(job.id, tech_id, scheduled_time).await {
+                Ok(scheduled_job) => scheduled_job,
+                Err(_) => job, // Fallback to created job if scheduling fails
+            }
+        } else {
+            job
+        };
+
+        let response = DispatchResponse {
+            job: JobResponse::from(final_job),
+            technician_id,
+            technician_name,
+            confidence_score,
+            estimated_arrival,
+            reasoning,
+        };
+
+        Ok(response)
+    }
+
+    pub async fn get_available_slots(&self, date: chrono::NaiveDate, duration_hours: f32, _required_skills: Option<Vec<String>>, _location: Option<serde_json::Value>) -> Result<Vec<crate::models::AvailableSlot>, JobError> {
+        // For now, return mock available slots for demonstration
+        // In a real implementation, this would query technician schedules and availability
+
+        let start_of_day = chrono::NaiveDateTime::new(date, chrono::NaiveTime::from_hms_opt(8, 0, 0).unwrap())
+            .and_local_timezone(chrono::Utc)
+            .unwrap();
+
+        let mut slots = Vec::new();
+
+        // Mock 3 technicians with available slots
+        let technicians = vec![
+            (uuid::Uuid::new_v4(), "John Smith".to_string()),
+            (uuid::Uuid::new_v4(), "Sarah Johnson".to_string()),
+            (uuid::Uuid::new_v4(), "Mike Wilson".to_string()),
+        ];
+
+        for (i, (tech_id, tech_name)) in technicians.into_iter().enumerate() {
+            // Create slots every 2 hours from 8 AM to 4 PM
+            let mut current_time = start_of_day + chrono::Duration::hours(i as i64 * 2);
+
+            while current_time < start_of_day + chrono::Duration::hours(8) {
+                let end_time = current_time + chrono::Duration::hours(duration_hours as i64);
+
+                // Check if slot conflicts with existing jobs
+                let has_conflict = sqlx::query!(
+                    r#"
+                    SELECT COUNT(*) as count
+                    FROM jobs
+                    WHERE technician_id = $1
+                    AND status IN ('SCHEDULED', 'IN_PROGRESS')
+                    AND (
+                        (scheduled_at <= $2 AND scheduled_at + INTERVAL '1 hour' * estimated_duration_hours > $2) OR
+                        (scheduled_at < $3 AND scheduled_at + INTERVAL '1 hour' * estimated_duration_hours >= $3) OR
+                        ($2 <= scheduled_at AND $3 >= scheduled_at + INTERVAL '1 hour' * estimated_duration_hours)
+                    )
+                    "#,
+                    tech_id,
+                    current_time,
+                    end_time,
+                )
+                .fetch_one(&self.pool)
+                .await?
+                .count > Some(0);
+
+                if !has_conflict {
+                    slots.push(crate::models::AvailableSlot {
+                        start_time: current_time,
+                        end_time,
+                        technician_id: tech_id,
+                        technician_name: tech_name.clone(),
+                    });
+                }
+
+                current_time = current_time + chrono::Duration::hours(2);
+            }
+        }
+
+        Ok(slots)
+    }
+
+    pub async fn check_technician_availability(&self, technician_id: Uuid, start_time: chrono::DateTime<chrono::Utc>, duration_hours: f32) -> Result<bool, JobError> {
+        let end_time = start_time + chrono::Duration::hours(duration_hours as i64);
+
+        let conflicting_jobs = sqlx::query!(
+            r#"
+            SELECT COUNT(*) as count
+            FROM jobs
+            WHERE technician_id = $1
+            AND status IN ('SCHEDULED', 'IN_PROGRESS')
+            AND (
+                (scheduled_at <= $2 AND scheduled_at + INTERVAL '1 hour' * estimated_duration_hours > $2) OR
+                (scheduled_at < $3 AND scheduled_at + INTERVAL '1 hour' * estimated_duration_hours >= $3) OR
+                ($2 <= scheduled_at AND $3 >= scheduled_at + INTERVAL '1 hour' * estimated_duration_hours)
+            )
+            "#,
+            technician_id,
+            start_time,
+            end_time,
+        )
+        .fetch_one(&self.pool)
+        .await?;
+
+        Ok(conflicting_jobs.count == Some(0))
     }
 }

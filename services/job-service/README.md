@@ -28,12 +28,15 @@ DRAFT → QUOTED → ACCEPTED → SCHEDULED → IN_PROGRESS → COMPLETED → IN
 - Job CRUD operations
 - State machine validation
 - Priority management (Low, Medium, High, Urgent)
-- Technician assignment
+- Technician assignment and scheduling
+- AI-powered dispatch and optimization
+- Availability management and conflict resolution
 - Scheduling and time tracking
 - Cost estimation and tracking
 - Address and location data
 - Comprehensive validation
 - Async database operations
+- Real-time scheduling algorithms
 
 ## API Endpoints
 
@@ -44,6 +47,13 @@ DRAFT → QUOTED → ACCEPTED → SCHEDULED → IN_PROGRESS → COMPLETED → IN
 - `GET /api/v1/jobs/:id` - Get job by ID
 - `PUT /api/v1/jobs/:id` - Update job
 - `DELETE /api/v1/jobs/:id` - Delete job
+
+### Scheduling Endpoints
+
+- `POST /api/v1/jobs/:id/schedule` - Schedule job with technician and time
+- `POST /api/v1/jobs/:id/assign` - Assign technician to job
+- `POST /api/v1/jobs/schedule/dispatch` - AI-powered job dispatch and scheduling
+- `GET /api/v1/jobs/schedule/available` - Get available time slots for scheduling
 
 ## Environment Variables
 
@@ -156,6 +166,106 @@ POST /api/v1/jobs
   "created_at": "2026-04-30T22:00:00Z",
   "updated_at": "2026-04-30T22:00:00Z"
 }
+```
+
+### AI Dispatch Job
+```json
+POST /api/v1/jobs/schedule/dispatch
+{
+  "title": "Emergency Pipe Burst",
+  "description": "Water pipe burst in basement, flooding",
+  "priority": "urgent",
+  "customer_id": "550e8400-e29b-41d4-a716-446655440000",
+  "address": {
+    "street": "456 Oak Ave",
+    "city": "Cape Town",
+    "province": "Western Cape",
+    "postalCode": "8001",
+    "country": "South Africa"
+  },
+  "estimated_duration_hours": 3.0,
+  "total_cost": 2500.00,
+  "required_skills": ["emergency", "pipe_repair"],
+  "urgency": "high"
+}
+```
+
+### Dispatch Response
+```json
+{
+  "job": {
+    "id": "550e8400-e29b-41d4-a716-446655440002",
+    "title": "Emergency Pipe Burst",
+    "description": "Water pipe burst in basement, flooding",
+    "status": "SCHEDULED",
+    "priority": "URGENT",
+    "customer_id": "550e8400-e29b-41d4-a716-446655440000",
+    "technician_id": "550e8400-e29b-41d4-a716-446655440003",
+    "address": {
+      "street": "456 Oak Ave",
+      "city": "Cape Town",
+      "province": "Western Cape",
+      "postalCode": "8001",
+      "country": "South Africa"
+    },
+    "estimated_duration_hours": 3.0,
+    "scheduled_at": "2026-05-01T10:30:00Z",
+    "total_cost": 2500.00
+  },
+  "technician_id": "550e8400-e29b-41d4-a716-446655440003",
+  "technician_name": "Sarah Johnson",
+  "confidence_score": 0.94,
+  "estimated_arrival": "2026-05-01T11:00:00Z",
+  "reasoning": [
+    "Emergency skill match: 100%",
+    "Availability: 95%",
+    "Location proximity: 92%",
+    "Rating: 98%"
+  ]
+}
+```
+
+### Schedule Job
+```json
+POST /api/v1/jobs/550e8400-e29b-41d4-a716-446655440001/schedule
+{
+  "technician_id": "550e8400-e29b-41d4-a716-446655440003",
+  "estimated_duration_hours": 2.5,
+  "scheduled_at": "2026-05-02T14:00:00Z",
+  "notes": "Rescheduled due to technician availability"
+}
+```
+
+### Get Available Slots
+```json
+GET /api/v1/jobs/schedule/available
+{
+  "date": "2026-05-01",
+  "duration_hours": 2.0,
+  "required_skills": ["plumbing", "drainage"],
+  "location": {
+    "lat": -33.9249,
+    "lng": 18.4241
+  }
+}
+```
+
+### Available Slots Response
+```json
+[
+  {
+    "start_time": "2026-05-01T08:00:00Z",
+    "end_time": "2026-05-01T10:00:00Z",
+    "technician_id": "550e8400-e29b-41d4-a716-446655440003",
+    "technician_name": "Sarah Johnson"
+  },
+  {
+    "start_time": "2026-05-01T10:00:00Z",
+    "end_time": "2026-05-01T12:00:00Z",
+    "technician_id": "550e8400-e29b-41d4-a716-446655440004",
+    "technician_name": "Mike Wilson"
+  }
+]
 ```
 
 ## State Machine Rules
