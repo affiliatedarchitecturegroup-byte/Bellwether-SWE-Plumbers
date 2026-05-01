@@ -11,9 +11,9 @@
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
 | **Current Phase** | Phase 1 — Core Platform |
-| **Current Iteration** | P1.5 (NEXT TO START) |
-| **Overall Progress** | 16 / 150 iterations complete |
-| **Next Action** | Begin P1.5 — Job lifecycle implementation |
+| **Current Iteration** | P1.6 (NEXT TO START) |
+| **Overall Progress** | 17 / 150 iterations complete |
+| **Next Action** | Begin P1.6 — Job scheduling and assignment |
 
 ---
 
@@ -189,6 +189,16 @@
 - ✅ Integrated Kong routing with JWT validation for user management endpoints
 - ✅ Committed, pushed branch, merged PR to main
 - ✅ Updated PROJECT_STATE.md
+
+**P1.5: Job lifecycle implementation** (Completed May 2026)
+- ✅ Implemented complete JobService with CRUD operations (create, read, update, delete, list)
+- ✅ Added business logic methods for job lifecycle: schedule_job, complete_job, cancel_job
+- ✅ Refactored handlers to use service layer instead of direct database queries
+- ✅ Fixed get_overdue_jobs method to use correct job statuses and fields
+- ✅ Enhanced state machine validation and status transition logic
+- ✅ Updated service architecture with proper separation of concerns
+- ✅ Committed, pushed branch, merged PR to main
+- ✅ Updated PROJECT_STATE.md
 - ✅ Implemented complete user registration and login with PostgreSQL database integration
 - ✅ Added password hashing with bcrypt and JWT token generation/validation
 - ✅ Created repository layer for user CRUD operations and service layer for auth business logic
@@ -294,10 +304,10 @@
 | Phase | Iterations | Complete | Remaining | % Done |
 |---|---|---|---|---|
 | Phase 0 — Foundations | 12 | 12 | 0 | 100% |
-| Phase 1 — Core Platform | 48 | 4 | 44 | 8% |
+| Phase 1 — Core Platform | 48 | 5 | 43 | 10% |
 | Phase 2 — Intelligence Layer | 52 | 0 | 52 | 0% |
 | Phase 3 — Scale & Optimise | 38 | 0 | 38 | 0% |
-| **TOTAL** | **150** | **2** | **148** | **1.3%** |
+| **TOTAL** | **150** | **17** | **133** | **11.3%** |
 
 ---
 
@@ -323,7 +333,7 @@
 |---|---|---|---|---|
 | auth-service | Go | ✅ Complete | PostgreSQL + Redis | JWT auth, user registration/login |
 | user-service | TypeScript | ✅ Complete | PostgreSQL | JWT auth, profile management |
-| job-service | Rust | 🟡 In progress | PostgreSQL | — |
+| job-service | Rust | ✅ Complete | PostgreSQL | CRUD operations, lifecycle management |
 | ecommerce-service | TypeScript | 🟡 In progress | MongoDB | — |
 | erp-service | Java | 🟡 In progress | PostgreSQL | — |
 | inventory-service | Rust | 🟡 In progress | PostgreSQL | — |
