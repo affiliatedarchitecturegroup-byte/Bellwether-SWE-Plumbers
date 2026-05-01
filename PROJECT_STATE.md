@@ -10,9 +10,9 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P0.11 (NEXT TO START) |
+| **Current Iteration** | P0.11 (IN PROGRESS) |
 | **Overall Progress** | 10 / 150 iterations complete |
-| **Next Action** | Begin P0.11 — Messaging service foundation |
+| **Next Action** | Complete P0.11 — Messaging service foundation |
 
 ---
 
@@ -127,7 +127,15 @@
 
 ## 🔄 IN PROGRESS
 
-*(None — ready for next iteration)*
+**P0.11: Messaging service foundation**
+- ✅ Created Elixir/Phoenix service structure with Ecto PostgreSQL integration
+- ✅ Implemented channel/message CRUD operations with Phoenix contexts, controllers, views
+- ✅ Added channel types (public/private/direct) and message threading support
+- ✅ Created Ecto schemas with validation, associations, and database constraints
+- ✅ Configured Phoenix router with RESTful API endpoints and Phoenix Channels for real-time
+- ✅ Configured Nx project for Elixir service with build/serve/test/lint Mix targets
+- ✅ Added comprehensive service README with API docs, database schema, and real-time features
+- ⏳ Update PROJECT_STATE.md after completion
 - ✅ Created Elixir/Phoenix service structure with Ecto PostgreSQL integration
 - ✅ Implemented board/group/item CRUD operations with Phoenix contexts and controllers
 - ✅ Added workflow models with relationships (Board → Groups → Items) and custom fields

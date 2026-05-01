@@ -1,0 +1,40 @@
+{
+  "name": "messaging-service",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "services/messaging-service/lib",
+  "projectType": "application",
+  "tags": ["type:service", "language:elixir"],
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/messaging-service && mix compile"
+      },
+      "outputs": ["{projectRoot}/_build"]
+    },
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/messaging-service && mix phx.server"
+      }
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/messaging-service && mix test"
+      }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/messaging-service && mix format"
+      }
+    },
+    "deps": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/messaging-service && mix deps.get"
+      }
+    }
+  }
+}
