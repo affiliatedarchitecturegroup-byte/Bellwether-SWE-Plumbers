@@ -10,9 +10,9 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P0.10 (IN PROGRESS) |
-| **Overall Progress** | 9 / 150 iterations complete |
-| **Next Action** | Complete P0.10 — Workflow service foundation |
+| **Current Iteration** | P0.11 (NEXT TO START) |
+| **Overall Progress** | 10 / 150 iterations complete |
+| **Next Action** | Begin P0.11 — Messaging service foundation |
 
 ---
 
@@ -112,11 +112,22 @@
 - ✅ Committed, pushed branch, merged PR to main
 - ✅ Updated PROJECT_STATE.md
 
+**P0.10: Workflow service foundation** (Completed April 2026)
+- ✅ Created Elixir/Phoenix service structure with Ecto PostgreSQL integration
+- ✅ Implemented board/group/item CRUD operations with Phoenix contexts, controllers, and views
+- ✅ Added workflow models with relationships (Board → Groups → Items), priorities, and custom fields
+- ✅ Created Ecto schemas with validation, associations, timestamps, and database constraints
+- ✅ Configured Phoenix router with RESTful API endpoints, health checks, and LiveDashboard
+- ✅ Configured Nx project for Elixir service with build/serve/test/lint Mix targets
+- ✅ Added comprehensive service README with API docs, database schema, and PM features
+- ✅ Committed, pushed branch, merged PR to main
+- ✅ Updated PROJECT_STATE.md
+
 ---
 
 ## 🔄 IN PROGRESS
 
-**P0.10: Workflow service foundation**
+*(None — ready for next iteration)*
 - ✅ Created Elixir/Phoenix service structure with Ecto PostgreSQL integration
 - ✅ Implemented board/group/item CRUD operations with Phoenix contexts and controllers
 - ✅ Added workflow models with relationships (Board → Groups → Items) and custom fields
@@ -201,7 +212,7 @@
 
 | Phase | Iterations | Complete | Remaining | % Done |
 |---|---|---|---|---|
-| Phase 0 — Foundations | 12 | 9 | 3 | 75% |
+| Phase 0 — Foundations | 12 | 10 | 2 | 83% |
 | Phase 1 — Core Platform | 48 | 0 | 48 | 0% |
 | Phase 2 — Intelligence Layer | 52 | 0 | 52 | 0% |
 | Phase 3 — Scale & Optimise | 38 | 0 | 38 | 0% |
@@ -236,7 +247,7 @@
 | erp-service | Java | 🟡 In progress | PostgreSQL | — |
 | inventory-service | Rust | 🟡 In progress | PostgreSQL | — |
 | notification-service | Go | 🟡 In progress | PostgreSQL + Redis | — |
-| workflow-service | Elixir | ⚪ Not started | PostgreSQL | — |
+| workflow-service | Elixir | 🟡 In progress | PostgreSQL | — |
 | messaging-service | Elixir | ⚪ Not started | PostgreSQL+Redis | — |
 | ai-service | Python | ⚪ Not started | — | — |
 | blockchain-service | TypeScript | ⚪ Not started | — | — |
@@ -278,13 +289,13 @@
 | Category | Target SLOC | Written | % |
 |---|---|---|---|
 | Frontend | 156,000 | ~1,200 | ~0.8% |
-| Backend Services | 152,700 | ~5,937 | ~3.9% |
+| Backend Services | 152,700 | ~7,206 | ~4.7% |
 | Smart Contracts | 7,300 | 0 | 0% |
 | Infrastructure | 10,600 | ~332 | ~3% |
 | Shared Libraries | 11,500 | 0 | 0% |
 | Testing Suite | 52,500 | 0 | 0% |
 | Documentation | 7,500 | 0 | 0% |
-| **TOTAL** | **398,100** | **~7,469** | **~1.9%** |
+| **TOTAL** | **398,100** | **~8,738** | **~2.2%** |
 
 ---
 
