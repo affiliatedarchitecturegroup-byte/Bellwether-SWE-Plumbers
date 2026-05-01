@@ -1,0 +1,40 @@
+{
+  "name": "ai-service",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "services/ai-service/src",
+  "projectType": "application",
+  "tags": ["type:service", "language:python"],
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/ai-service && python -m py_compile src/main.py"
+      },
+      "outputs": ["{projectRoot}/__pycache__"]
+    },
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/ai-service && python src/main.py"
+      }
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/ai-service && python -m pytest tests/"
+      }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/ai-service && python -m flake8 src/ --max-line-length=120"
+      }
+    },
+    "deps": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/ai-service && pip install -r requirements.txt"
+      }
+    }
+  }
+}

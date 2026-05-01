@@ -10,9 +10,9 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P0.12 (NEXT TO START) |
+| **Current Iteration** | P0.12 (IN PROGRESS) |
 | **Overall Progress** | 11 / 150 iterations complete |
-| **Next Action** | Begin P0.12 — AI service foundation |
+| **Next Action** | Complete P0.12 — AI service foundation |
 
 ---
 
@@ -138,7 +138,15 @@
 
 ## 🔄 IN PROGRESS
 
-*(None — ready for next iteration)*
+**P0.12: AI service foundation**
+- ✅ Created Python/FastAPI service structure with async endpoints and ML dependencies
+- ✅ Implemented AI dispatch engine with multi-factor technician scoring and optimization
+- ✅ Added NLP product search with sentence transformers and vector similarity search
+- ✅ Created quote generation service with LLM integration for professional quote creation
+- ✅ Added predictive maintenance, computer vision, and compliance document AI services
+- ✅ Configured Nx project for Python service with build/serve/test/lint targets
+- ✅ Added comprehensive service README with API docs, ML models, and AI capabilities
+- ⏳ Update PROJECT_STATE.md after completion
 - ✅ Created Elixir/Phoenix service structure with Ecto PostgreSQL integration
 - ✅ Implemented channel/message CRUD operations with Phoenix contexts, controllers, views
 - ✅ Added channel types (public/private/direct) and message threading support
