@@ -8,14 +8,12 @@ The Bellwether SWE Plumbers web application is being set up on a Next.js 16 foun
 
 ## Recently Completed
 
-- [x] Base Next.js 16 setup with App Router
-- [x] TypeScript configuration with strict mode
-- [x] Tailwind CSS 4 integration
-- [x] ESLint configuration
-- [x] Memory bank updated for Bellwether SWE Plumbers
-- [ ] Implement service booking system
-- [ ] Add customer management features
-- [ ] Set up admin dashboard
+- [x] P1.5: Job lifecycle implementation - Complete JobService with CRUD operations, business logic methods (schedule_job, complete_job, cancel_job), service layer architecture
+- [x] Refactored job service handlers to use service layer instead of direct DB queries
+- [x] Enhanced state machine validation and status transitions
+- [x] Fixed get_overdue_jobs method with correct job statuses
+- [x] Updated PROJECT_STATE.md and progress tracking
+- [ ] P1.6: Job scheduling and assignment (next)
 
 ## Current Structure
 
@@ -28,12 +26,11 @@ The Bellwether SWE Plumbers web application is being set up on a Next.js 16 foun
 
 ## Current Focus
 
-Preparing for Bellwether SWE Plumbers application development:
+Bellwether SWE Plumbers SaaS platform development (Phase 1 - Core Platform):
 
-1. Review detailed requirements from Dropbox link
-2. Implement core service booking functionality
-3. Set up customer and admin portals
-4. Integrate payment and scheduling systems
+1. **Completed**: P0.1-P0.12 (Foundations) + P1.1-P1.5 (Core Platform database/service integration)
+2. **Next**: P1.6 - Job scheduling and assignment logic
+3. **Goal**: Complete all 150 iterations for full SaaS platform with 10+ microservices
 
 ## Quick Start Guide
 
@@ -63,4 +60,5 @@ Preparing for Bellwether SWE Plumbers application development:
 
 | Date | Changes |
 |------|---------|
+| 2026-05-01 | Completed P1.5 job lifecycle implementation with full service layer architecture |
 | 2026-04-30 | Updated memory bank for Bellwether SWE Plumbers application |

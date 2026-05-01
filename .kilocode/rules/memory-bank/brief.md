@@ -2,52 +2,61 @@
 
 ## Purpose
 
-This is a minimal Next.js starter template designed for AI-assisted development. It provides a clean foundation that can be extended to build any type of web application through interaction with an AI assistant.
+Bellwether SWE Plumbers is a comprehensive SaaS platform for plumbing service management. The platform consists of 10+ microservices built with polyglot architecture (Go, TypeScript, Rust, Java, Elixir, Python) providing end-to-end plumbing business operations including job management, ecommerce, ERP, inventory, notifications, workflow, messaging, and AI-powered features.
 
 ## Target Users
 
-- Bellwether SWE team members
-- Plumbing service customers
-- Administrators managing service operations
+- **Plumbing Technicians**: Mobile field workforce with job assignments and updates
+- **Customers**: Homeowners/businesses booking services and tracking jobs
+- **Administrators**: Office staff managing operations, scheduling, and business metrics
+- **Management**: Executives monitoring business performance and financials
 
 ## Core Use Case
 
-The application provides:
+The platform provides comprehensive plumbing business management:
 
-1. Public-facing plumbing services information and booking
-2. Customer service management and tracking
-3. Administrative tools for service operations
-4. Integration with business systems
+1. **Job Lifecycle**: From customer inquiry to completed work with full tracking
+2. **Ecommerce**: Product catalog with 15K+ SKUs, online ordering, warehouse fulfillment
+3. **ERP**: Financial management, invoicing, accounting, and business intelligence
+4. **Inventory**: Multi-warehouse stock management with procurement and transfers
+5. **Workflow**: Project management with Kanban boards and team collaboration
+6. **AI Features**: Smart dispatch, quote generation, predictive maintenance, compliance
+7. **Real-time Communication**: Team messaging and customer notifications
 
 ## Key Requirements
 
 ### Must Have
 
-- Service booking and scheduling system
-- Customer management portal
-- Service history and tracking
-- Payment integration
-- Mobile-responsive design
-- Secure authentication
+- Complete microservices architecture with 11 services
+- PostgreSQL databases with proper schemas and migrations
+- Kong API gateway with JWT authentication and rate limiting
+- Docker containerization with health checks
+- RESTful APIs with comprehensive validation
+- State machine-based business logic
+- Multi-channel notifications (email/SMS/push/in-app)
+- Real-time messaging and workflow collaboration
 
 ### Nice to Have
 
-- Real-time notifications
-- Service area mapping
-- Emergency service priority
-- Inventory management
-- Analytics dashboard
+- Blockchain integration for warranties and certifications
+- AI-powered demand forecasting and staff optimization
+- Mobile apps for field technicians and customers
+- Advanced analytics and business intelligence
+- Integration with third-party tools (QuickBooks, Xero, etc.)
 
 ## Success Metrics
 
-- Streamlined service booking process
-- Positive customer feedback
-- Efficient service delivery
-- Secure data handling
+- 150 iterations completed with fully functional SaaS platform
+- All microservices operational with proper inter-service communication
+- Production-ready code with comprehensive testing and documentation
+- Scalable architecture supporting 1000+ concurrent users
+- 99.9% uptime with proper monitoring and logging
 
 ## Constraints
 
-- Must comply with plumbing industry regulations
-- Secure handling of customer data
-- 24/7 service availability requirements
-- Mobile-first responsive design
+- Polyglot architecture with specific technology choices per service
+- CIDB grading compliance for South African construction industry
+- B-BBEE Level 2 compliance for procurement advantages
+- Secure handling of financial and personal customer data
+- 24/7 service availability with emergency response capabilities
+- Mobile-first design for field technicians
