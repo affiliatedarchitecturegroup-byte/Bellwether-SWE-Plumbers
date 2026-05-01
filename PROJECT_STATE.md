@@ -10,9 +10,10 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P1.0 (Phase 1 transition) |
-| **Overall Progress** | 12 / 150 iterations complete |
-| **Next Action** | Begin Phase 1 — Core Platform Development |
+| **Current Phase** | Phase 1 — Core Platform |
+| **Current Iteration** | P1.2 (NEXT TO START) |
+| **Overall Progress** | 13 / 150 iterations complete |
+| **Next Action** | Begin P1.2 — Service integration setup |
 
 ---
 
@@ -149,7 +150,15 @@
 
 ## 🔄 IN PROGRESS
 
-*(Phase 0 Foundations Complete - Ready for Phase 1)*
+**P1.1: Database schema and migrations setup** (Completed May 2026)
+- ✅ Created PostgreSQL schemas for 7 microservices (auth, user, job, erp, inventory, workflow, messaging)
+- ✅ Implemented custom ENUM types and JSONB fields for complex data structures
+- ✅ Set up MongoDB collections, indexes, and sample data for ecommerce service
+- ✅ Configured Redis data structures for queues, caching, and session management
+- ✅ Created comprehensive migration scripts and master migration runner
+- ✅ Added database migration command to package.json
+- ✅ Committed, pushed branch, merged PR to main
+- ✅ Updated PROJECT_STATE.md
 - ✅ Created Python/FastAPI service structure with async endpoints and ML dependencies
 - ✅ Implemented AI dispatch engine with multi-factor technician scoring and optimization
 - ✅ Added NLP product search with sentence transformers and vector similarity search
@@ -251,7 +260,7 @@
 | Phase | Iterations | Complete | Remaining | % Done |
 |---|---|---|---|---|
 | Phase 0 — Foundations | 12 | 12 | 0 | 100% |
-| Phase 1 — Core Platform | 48 | 0 | 48 | 0% |
+| Phase 1 — Core Platform | 48 | 1 | 47 | 2% |
 | Phase 2 — Intelligence Layer | 52 | 0 | 52 | 0% |
 | Phase 3 — Scale & Optimise | 38 | 0 | 38 | 0% |
 | **TOTAL** | **150** | **2** | **148** | **1.3%** |
@@ -333,7 +342,7 @@
 | Shared Libraries | 11,500 | 0 | 0% |
 | Testing Suite | 52,500 | 0 | 0% |
 | Documentation | 7,500 | 0 | 0% |
-| **TOTAL** | **398,100** | **~10,668** | **~2.7%** |
+| **TOTAL** | **398,100** | **~11,868** | **~3.0%** |
 
 ---
 
