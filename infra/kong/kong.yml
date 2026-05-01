@@ -1,0 +1,328 @@
+_format_version: "3.0"
+
+# Kong API Gateway Configuration for Bellwether SWE Platform
+# This configuration sets up routing, authentication, and rate limiting
+
+# Upstream services
+upstreams:
+  - name: auth-service
+    targets:
+      - target: auth-service:8080
+        weight: 100
+  - name: user-service
+    targets:
+      - target: user-service:8081
+        weight: 100
+  - name: job-service
+    targets:
+      - target: job-service:8082
+        weight: 100
+  - name: ecommerce-service
+    targets:
+      - target: ecommerce-service:8083
+        weight: 100
+  - name: erp-service
+    targets:
+      - target: erp-service:8084
+        weight: 100
+  - name: inventory-service
+    targets:
+      - target: inventory-service:8085
+        weight: 100
+  - name: notification-service
+    targets:
+      - target: notification-service:8086
+        weight: 100
+  - name: workflow-service
+    targets:
+      - target: workflow-service:8087
+        weight: 100
+  - name: messaging-service
+    targets:
+      - target: messaging-service:8088
+        weight: 100
+  - name: ai-service
+    targets:
+      - target: ai-service:8089
+        weight: 100
+
+# Services
+services:
+  - name: auth-service
+    url: http://auth-service:8080
+    routes:
+      - name: auth-routes
+        paths:
+          - /api/v1/auth
+        methods:
+          - GET
+          - POST
+          - PUT
+          - DELETE
+        plugins:
+          - name: cors
+          - name: rate-limiting
+            config:
+              minute: 100
+              hour: 1000
+          - name: request-transformer
+            config:
+              add:
+                headers:
+                  - "X-Service-Name:auth-service"
+  - name: user-service
+    url: http://user-service:8081
+    routes:
+      - name: user-routes
+        paths:
+          - /api/v1/users
+        methods:
+          - GET
+          - POST
+          - PUT
+          - DELETE
+        plugins:
+          - name: cors
+          - name: rate-limiting
+            config:
+              minute: 200
+              hour: 2000
+          - name: jwt
+            config:
+              claims_to_verify:
+                - "exp"
+                - "nbf"
+  - name: job-service
+    url: http://job-service:8082
+    routes:
+      - name: job-routes
+        paths:
+          - /api/v1/jobs
+        methods:
+          - GET
+          - POST
+          - PUT
+          - DELETE
+        plugins:
+          - name: cors
+          - name: rate-limiting
+            config:
+              minute: 150
+              hour: 1500
+          - name: jwt
+  - name: ecommerce-service
+    url: http://ecommerce-service:8083
+    routes:
+      - name: product-routes
+        paths:
+          - /api/v1/products
+        methods:
+          - GET
+          - POST
+          - PUT
+          - DELETE
+        plugins:
+          - name: cors
+          - name: rate-limiting
+            config:
+              minute: 300
+              hour: 3000
+      - name: cart-routes
+        paths:
+          - /api/v1/cart
+        methods:
+          - GET
+          - POST
+          - PUT
+          - DELETE
+        plugins:
+          - name: cors
+          - name: jwt
+      - name: order-routes
+        paths:
+          - /api/v1/orders
+        methods:
+          - GET
+          - POST
+          - PUT
+          - DELETE
+        plugins:
+          - name: cors
+          - name: jwt
+  - name: erp-service
+    url: http://erp-service:8084
+    routes:
+      - name: invoice-routes
+        paths:
+          - /api/v1/invoices
+        methods:
+          - GET
+          - POST
+          - PUT
+          - DELETE
+        plugins:
+          - name: cors
+          - name: rate-limiting
+            config:
+              minute: 100
+              hour: 1000
+          - name: jwt
+  - name: inventory-service
+    url: http://inventory-service:8085
+    routes:
+      - name: inventory-routes
+        paths:
+          - /api/v1/inventory
+        methods:
+          - GET
+          - POST
+          - PUT
+          - DELETE
+        plugins:
+          - name: cors
+          - name: rate-limiting
+            config:
+              minute: 200
+              hour: 2000
+          - name: jwt
+  - name: notification-service
+    url: http://notification-service:8086
+    routes:
+      - name: notification-routes
+        paths:
+          - /api/v1/notifications
+        methods:
+          - GET
+          - POST
+          - PUT
+          - DELETE
+        plugins:
+          - name: cors
+          - name: rate-limiting
+            config:
+              minute: 50
+              hour: 500
+          - name: jwt
+  - name: workflow-service
+    url: http://workflow-service:8087
+    routes:
+      - name: board-routes
+        paths:
+          - /api/v1/boards
+        methods:
+          - GET
+          - POST
+          - PUT
+          - DELETE
+        plugins:
+          - name: cors
+          - name: rate-limiting
+            config:
+              minute: 150
+              hour: 1500
+          - name: jwt
+      - name: group-routes
+        paths:
+          - /api/v1/groups
+        methods:
+          - GET
+          - POST
+          - PUT
+          - DELETE
+        plugins:
+          - name: cors
+          - name: jwt
+      - name: item-routes
+        paths:
+          - /api/v1/items
+        methods:
+          - GET
+          - POST
+          - PUT
+          - DELETE
+        plugins:
+          - name: cors
+          - name: jwt
+  - name: messaging-service
+    url: http://messaging-service:8088
+    routes:
+      - name: channel-routes
+        paths:
+          - /api/v1/channels
+        methods:
+          - GET
+          - POST
+          - PUT
+          - DELETE
+        plugins:
+          - name: cors
+          - name: rate-limiting
+            config:
+              minute: 200
+              hour: 2000
+          - name: jwt
+      - name: message-routes
+        paths:
+          - /api/v1/messages
+        methods:
+          - GET
+          - POST
+          - PUT
+          - DELETE
+        plugins:
+          - name: cors
+          - name: jwt
+  - name: ai-service
+    url: http://ai-service:8089
+    routes:
+      - name: ai-routes
+        paths:
+          - /api/v1/ai
+        methods:
+          - GET
+          - POST
+          - PUT
+          - DELETE
+        plugins:
+          - name: cors
+          - name: rate-limiting
+            config:
+              minute: 50
+              hour: 500
+          - name: jwt
+
+# Global plugins
+plugins:
+  - name: cors
+    config:
+      origins:
+        - "http://localhost:3000"
+        - "http://localhost:3001"
+        - "https://app.bellwetherswe.co.za"
+      methods:
+        - "GET"
+        - "POST"
+        - "PUT"
+        - "DELETE"
+        - "OPTIONS"
+      headers:
+        - "Accept"
+        - "Accept-Version"
+        - "Content-Length"
+        - "Content-MD5"
+        - "Content-Type"
+        - "Date"
+        - "X-Auth-Token"
+        - "Authorization"
+      credentials: true
+
+  - name: rate-limiting
+    config:
+      minute: 1000
+      hour: 10000
+      policy: "local"
+
+# Consumers (for future API key authentication)
+consumers:
+  - username: "bellwether-platform"
+    custom_id: "platform-consumer"

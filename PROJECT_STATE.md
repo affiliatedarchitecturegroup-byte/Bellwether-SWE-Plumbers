@@ -11,9 +11,9 @@
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
 | **Current Phase** | Phase 1 — Core Platform |
-| **Current Iteration** | P1.2 (NEXT TO START) |
+| **Current Iteration** | P1.2 (IN PROGRESS) |
 | **Overall Progress** | 13 / 150 iterations complete |
-| **Next Action** | Begin P1.2 — Service integration setup |
+| **Next Action** | Complete P1.2 — Service integration setup |
 
 ---
 
@@ -150,7 +150,13 @@
 
 ## 🔄 IN PROGRESS
 
-**P1.1: Database schema and migrations setup** (Completed May 2026)
+**P1.2: Service integration setup**
+- ✅ Configured Kong API gateway with declarative configuration for all 11 microservices
+- ✅ Set up service routing, authentication plugins (JWT), and rate limiting per service
+- ✅ Added service containers to Docker Compose with proper dependencies and networking
+- ✅ Implemented CORS, request transformation, and load balancing in Kong configuration
+- ✅ Created comprehensive service integration documentation with API endpoints and communication patterns
+- ⏳ Update PROJECT_STATE.md after completion
 - ✅ Created PostgreSQL schemas for 7 microservices (auth, user, job, erp, inventory, workflow, messaging)
 - ✅ Implemented custom ENUM types and JSONB fields for complex data structures
 - ✅ Set up MongoDB collections, indexes, and sample data for ecommerce service
