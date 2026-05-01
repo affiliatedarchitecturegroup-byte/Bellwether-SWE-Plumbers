@@ -14,7 +14,11 @@ type Claims struct {
 	jwt.RegisteredClaims
 }
 
-var jwtSecret = []byte("your-secret-key-change-in-production") // TODO: Load from config
+var jwtSecret []byte
+
+func SetJWTSecret(secret string) {
+	jwtSecret = []byte(secret)
+}
 
 func GenerateAccessToken(userID uuid.UUID, email, role string) (string, error) {
 	claims := Claims{

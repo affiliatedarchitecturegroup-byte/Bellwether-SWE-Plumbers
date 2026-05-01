@@ -5,14 +5,16 @@ import (
 	"net/http"
 
 	"github.com/bellwether-swe/auth-service/internal/models"
+	"github.com/bellwether-swe/auth-service/internal/service"
+	"github.com/google/uuid"
 )
 
 type AuthHandler struct {
-	// TODO: Add service dependencies
+	authService *service.AuthService
 }
 
-func NewAuthHandler() *AuthHandler {
-	return &AuthHandler{}
+func NewAuthHandler(authService *service.AuthService) *AuthHandler {
+	return &AuthHandler{authService: authService}
 }
 
 func (h *AuthHandler) Register(w http.ResponseWriter, r *http.Request) {
@@ -22,20 +24,16 @@ func (h *AuthHandler) Register(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// TODO: Implement registration logic
-	// - Validate input
-	// - Check if user exists
-	// - Hash password
-	// - Save to database
-	// - Generate tokens
-
-	response := map[string]string{
-		"message": "Registration endpoint - implementation pending",
-		"email":   req.Email,
+	// Register user
+	authResponse, err := h.authService.Register(req)
+	if err != nil {
+		http.Error(w, err.Error(), http.StatusBadRequest)
+		return
 	}
 
 	w.Header().Set("Content-Type", "application/json")
-	json.NewEncoder(w).Encode(response)
+	w.WriteHeader(http.StatusCreated)
+	json.NewEncoder(w).Encode(authResponse)
 }
 
 func (h *AuthHandler) Login(w http.ResponseWriter, r *http.Request) {
@@ -45,30 +43,47 @@ func (h *AuthHandler) Login(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// TODO: Implement login logic
-	// - Validate credentials
-	// - Generate JWT tokens
-	// - Return auth response
-
-	response := map[string]string{
-		"message": "Login endpoint - implementation pending",
-		"email":   req.Email,
+	// Login user
+	authResponse, err := h.authService.Login(req)
+	if err != nil {
+		http.Error(w, err.Error(), http.StatusUnauthorized)
+		return
 	}
 
 	w.Header().Set("Content-Type", "application/json")
-	json.NewEncoder(w).Encode(response)
+	json.NewEncoder(w).Encode(authResponse)
 }
 
 func (h *AuthHandler) GetProfile(w http.ResponseWriter, r *http.Request) {
-	// TODO: Get user from context (set by auth middleware)
-	// Return user profile
+	// Get user ID from context (set by auth middleware)
+	userIDVal := r.Context().Value("user_id")
+	if userIDVal == nil {
+		http.Error(w, "Unauthorized", http.StatusUnauthorized)
+		return
+	}
 
-	response := map[string]string{
-		"message": "Get profile endpoint - implementation pending",
+	userID, ok := userIDVal.(string)
+	if !ok {
+		http.Error(w, "Invalid user ID", http.StatusBadRequest)
+		return
+	}
+
+	// Parse UUID
+	userUUID, err := uuid.Parse(userID)
+	if err != nil {
+		http.Error(w, "Invalid user ID format", http.StatusBadRequest)
+		return
+	}
+
+	// Get user profile
+	userProfile, err := h.authService.GetProfile(userUUID)
+	if err != nil {
+		http.Error(w, "User not found", http.StatusNotFound)
+		return
 	}
 
 	w.Header().Set("Content-Type", "application/json")
-	json.NewEncoder(w).Encode(response)
+	json.NewEncoder(w).Encode(userProfile)
 }
 
 func (h *AuthHandler) RefreshToken(w http.ResponseWriter, r *http.Request) {
