@@ -10,9 +10,9 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P0.12 (IN PROGRESS) |
-| **Overall Progress** | 11 / 150 iterations complete |
-| **Next Action** | Complete P0.12 — AI service foundation |
+| **Current Iteration** | P1.0 (Phase 1 transition) |
+| **Overall Progress** | 12 / 150 iterations complete |
+| **Next Action** | Begin Phase 1 — Core Platform Development |
 
 ---
 
@@ -134,11 +134,22 @@
 - ✅ Committed, pushed branch, merged PR to main
 - ✅ Updated PROJECT_STATE.md
 
+**P0.12: AI service foundation** (Completed April 2026)
+- ✅ Created Python/FastAPI service structure with async endpoints and comprehensive ML dependencies
+- ✅ Implemented AI dispatch engine with multi-factor technician scoring (skills/location/availability/rating/proximity)
+- ✅ Added NLP product search with sentence transformers, vector embeddings, and semantic similarity
+- ✅ Created quote generation service with LLM integration for professional quote creation from scope descriptions
+- ✅ Added predictive maintenance, computer vision analysis, and compliance document AI services
+- ✅ Configured Nx project for Python service with build/serve/test/lint targets
+- ✅ Added detailed service README with API docs, ML model descriptions, and AI feature specifications
+- ✅ Committed, pushed branch, merged PR to main
+- ✅ Updated PROJECT_STATE.md
+
 ---
 
 ## 🔄 IN PROGRESS
 
-**P0.12: AI service foundation**
+*(Phase 0 Foundations Complete - Ready for Phase 1)*
 - ✅ Created Python/FastAPI service structure with async endpoints and ML dependencies
 - ✅ Implemented AI dispatch engine with multi-factor technician scoring and optimization
 - ✅ Added NLP product search with sentence transformers and vector similarity search
@@ -239,7 +250,7 @@
 
 | Phase | Iterations | Complete | Remaining | % Done |
 |---|---|---|---|---|
-| Phase 0 — Foundations | 12 | 11 | 1 | 92% |
+| Phase 0 — Foundations | 12 | 12 | 0 | 100% |
 | Phase 1 — Core Platform | 48 | 0 | 48 | 0% |
 | Phase 2 — Intelligence Layer | 52 | 0 | 52 | 0% |
 | Phase 3 — Scale & Optimise | 38 | 0 | 38 | 0% |
@@ -276,7 +287,7 @@
 | notification-service | Go | 🟡 In progress | PostgreSQL + Redis | — |
 | workflow-service | Elixir | 🟡 In progress | PostgreSQL | — |
 | messaging-service | Elixir | 🟡 In progress | PostgreSQL+Redis | — |
-| ai-service | Python | ⚪ Not started | — | — |
+| ai-service | Python | 🟡 In progress | PostgreSQL + Redis | — |
 | blockchain-service | TypeScript | ⚪ Not started | — | — |
 | analytics-service | Python | ⚪ Not started | ClickHouse | — |
 | search-service | Rust | ⚪ Not started | Meilisearch | — |
@@ -316,13 +327,13 @@
 | Category | Target SLOC | Written | % |
 |---|---|---|---|
 | Frontend | 156,000 | ~1,200 | ~0.8% |
-| Backend Services | 152,700 | ~8,237 | ~5.4% |
+| Backend Services | 152,700 | ~9,136 | ~6.0% |
 | Smart Contracts | 7,300 | 0 | 0% |
 | Infrastructure | 10,600 | ~332 | ~3% |
 | Shared Libraries | 11,500 | 0 | 0% |
 | Testing Suite | 52,500 | 0 | 0% |
 | Documentation | 7,500 | 0 | 0% |
-| **TOTAL** | **398,100** | **~9,769** | **~2.5%** |
+| **TOTAL** | **398,100** | **~10,668** | **~2.7%** |
 
 ---
 
