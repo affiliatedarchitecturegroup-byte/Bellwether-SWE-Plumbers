@@ -11,9 +11,9 @@
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
 | **Current Phase** | Phase 1 — Core Platform |
-| **Current Iteration** | P1.4 (IN PROGRESS) |
-| **Overall Progress** | 15 / 150 iterations complete |
-| **Next Action** | Complete P1.4 — User management integration |
+| **Current Iteration** | P1.5 (NEXT TO START) |
+| **Overall Progress** | 16 / 150 iterations complete |
+| **Next Action** | Begin P1.5 — Job lifecycle implementation |
 
 ---
 
@@ -181,13 +181,14 @@
 
 ## 🔄 IN PROGRESS
 
-**P1.4: User management integration**
+**P1.4: User management integration** (Completed May 2026)
 - ✅ Connected user-service to PostgreSQL database (users_db) with full user CRUD operations
 - ✅ Added JWT authentication middleware for protected user endpoints
 - ✅ Implemented user profile management with addresses, preferences, and extended user data
 - ✅ Created database connection pooling and proper error handling in user service
 - ✅ Integrated Kong routing with JWT validation for user management endpoints
-- ⏳ Update PROJECT_STATE.md after completion
+- ✅ Committed, pushed branch, merged PR to main
+- ✅ Updated PROJECT_STATE.md
 - ✅ Implemented complete user registration and login with PostgreSQL database integration
 - ✅ Added password hashing with bcrypt and JWT token generation/validation
 - ✅ Created repository layer for user CRUD operations and service layer for auth business logic
@@ -293,7 +294,7 @@
 | Phase | Iterations | Complete | Remaining | % Done |
 |---|---|---|---|---|
 | Phase 0 — Foundations | 12 | 12 | 0 | 100% |
-| Phase 1 — Core Platform | 48 | 3 | 45 | 6% |
+| Phase 1 — Core Platform | 48 | 4 | 44 | 8% |
 | Phase 2 — Intelligence Layer | 52 | 0 | 52 | 0% |
 | Phase 3 — Scale & Optimise | 38 | 0 | 38 | 0% |
 | **TOTAL** | **150** | **2** | **148** | **1.3%** |
@@ -321,7 +322,7 @@
 | Service | Language | Status | DB | Tests |
 |---|---|---|---|---|
 | auth-service | Go | ✅ Complete | PostgreSQL + Redis | JWT auth, user registration/login |
-| user-service | TypeScript | 🟡 In progress | PostgreSQL | — |
+| user-service | TypeScript | ✅ Complete | PostgreSQL | JWT auth, profile management |
 | job-service | Rust | 🟡 In progress | PostgreSQL | — |
 | ecommerce-service | TypeScript | 🟡 In progress | MongoDB | — |
 | erp-service | Java | 🟡 In progress | PostgreSQL | — |
@@ -369,13 +370,13 @@
 | Category | Target SLOC | Written | % |
 |---|---|---|---|
 | Frontend | 156,000 | ~1,200 | ~0.8% |
-| Backend Services | 152,700 | ~9,470 | ~6.2% |
+| Backend Services | 152,700 | ~9,570 | ~6.3% |
 | Smart Contracts | 7,300 | 0 | 0% |
 | Infrastructure | 10,600 | ~332 | ~3% |
 | Shared Libraries | 11,500 | 0 | 0% |
 | Testing Suite | 52,500 | 0 | 0% |
 | Documentation | 7,500 | 0 | 0% |
-| **TOTAL** | **398,100** | **~13,049** | **~3.3%** |
+| **TOTAL** | **398,100** | **~13,149** | **~3.3%** |
 
 ---
 
