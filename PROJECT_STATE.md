@@ -10,9 +10,9 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P0.9 (IN PROGRESS) |
-| **Overall Progress** | 8 / 150 iterations complete |
-| **Next Action** | Complete P0.9 — Notification service foundation |
+| **Current Iteration** | P1.0 (NEXT TO START) |
+| **Overall Progress** | 9 / 150 iterations complete |
+| **Next Action** | Begin P1.0 — Phase 1 transition |
 
 ---
 
@@ -101,11 +101,22 @@
 - ✅ Committed, pushed branch, merged PR to main
 - ✅ Updated PROJECT_STATE.md
 
+**P0.9: Notification service foundation** (Completed April 2026)
+- ✅ Created Go service structure with standard layout (cmd/, internal/, pkg/)
+- ✅ Implemented multi-channel notification models with 4 channels (email/SMS/push/in-app) and status tracking
+- ✅ Added notification types for business events (job_assigned, invoice_sent, payment_received, low_stock, system_alert)
+- ✅ Created notification handlers with RESTful API endpoints and Redis queue management
+- ✅ Implemented provider packages for email (SMTP), SMS (Twilio), and push (FCM) with configuration
+- ✅ Configured Nx project for Go service with build/serve/test/lint targets
+- ✅ Added comprehensive service README with API docs, database schema, and multi-channel workflows
+- ✅ Committed, pushed branch, merged PR to main
+- ✅ Updated PROJECT_STATE.md
+
 ---
 
 ## 🔄 IN PROGRESS
 
-**P0.9: Notification service foundation**
+*(None — ready for next iteration)*
 - ✅ Created Go service structure with standard layout (cmd/, internal/, pkg/)
 - ✅ Implemented multi-channel notification models (email/SMS/push/in-app) with status tracking
 - ✅ Added notification types for business events (job_assigned, invoice_sent, low_stock, etc.)
@@ -182,7 +193,7 @@
 
 | Phase | Iterations | Complete | Remaining | % Done |
 |---|---|---|---|---|
-| Phase 0 — Foundations | 12 | 8 | 4 | 67% |
+| Phase 0 — Foundations | 12 | 9 | 3 | 75% |
 | Phase 1 — Core Platform | 48 | 0 | 48 | 0% |
 | Phase 2 — Intelligence Layer | 52 | 0 | 52 | 0% |
 | Phase 3 — Scale & Optimise | 38 | 0 | 38 | 0% |
@@ -216,7 +227,7 @@
 | ecommerce-service | TypeScript | 🟡 In progress | MongoDB | — |
 | erp-service | Java | 🟡 In progress | PostgreSQL | — |
 | inventory-service | Rust | 🟡 In progress | PostgreSQL | — |
-| notification-service | Go | ⚪ Not started | Redis | — |
+| notification-service | Go | 🟡 In progress | PostgreSQL + Redis | — |
 | workflow-service | Elixir | ⚪ Not started | PostgreSQL | — |
 | messaging-service | Elixir | ⚪ Not started | PostgreSQL+Redis | — |
 | ai-service | Python | ⚪ Not started | — | — |
@@ -259,13 +270,13 @@
 | Category | Target SLOC | Written | % |
 |---|---|---|---|
 | Frontend | 156,000 | ~1,200 | ~0.8% |
-| Backend Services | 152,700 | ~5,153 | ~3.4% |
+| Backend Services | 152,700 | ~5,937 | ~3.9% |
 | Smart Contracts | 7,300 | 0 | 0% |
 | Infrastructure | 10,600 | ~332 | ~3% |
 | Shared Libraries | 11,500 | 0 | 0% |
 | Testing Suite | 52,500 | 0 | 0% |
 | Documentation | 7,500 | 0 | 0% |
-| **TOTAL** | **398,100** | **~6,685** | **~1.7%** |
+| **TOTAL** | **398,100** | **~7,469** | **~1.9%** |
 
 ---
 
