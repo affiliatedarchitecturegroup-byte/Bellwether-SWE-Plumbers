@@ -1,0 +1,791 @@
+{
+  "version": "6.0",
+  "nxVersion": "22.7.1",
+  "pathMappings": {},
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": ".gitignore",
+        "hash": "1867017717006394117"
+      },
+      {
+        "file": ".kilocode/recipes/add-database.md",
+        "hash": "16815116881414642765"
+      },
+      {
+        "file": ".kilocode/rules/development.md",
+        "hash": "2842951311412185636"
+      },
+      {
+        "file": ".kilocode/rules/memory-bank-instructions.md",
+        "hash": "6513760262419524410"
+      },
+      {
+        "file": ".kilocode/rules/memory-bank/architecture.md",
+        "hash": "2918277260079665951"
+      },
+      {
+        "file": ".kilocode/rules/memory-bank/brief.md",
+        "hash": "10876007561019956488"
+      },
+      {
+        "file": ".kilocode/rules/memory-bank/context.md",
+        "hash": "11419146301417310768"
+      },
+      {
+        "file": ".kilocode/rules/memory-bank/product.md",
+        "hash": "15190500573792794866"
+      },
+      {
+        "file": ".kilocode/rules/memory-bank/tech.md",
+        "hash": "18216920747205281893"
+      },
+      {
+        "file": "AGENTS.md",
+        "hash": "18243675486849510169"
+      },
+      {
+        "file": "PROJECT_STATE.md",
+        "hash": "1309205939992686753"
+      },
+      {
+        "file": "bun.lock",
+        "hash": "8538992688860562893"
+      },
+      {
+        "file": "infra/docker/README.md",
+        "hash": "8193002453942945864"
+      },
+      {
+        "file": "infra/docker/docker-compose.dev.yml",
+        "hash": "1748524959935674458"
+      },
+      {
+        "file": "infra/docker/init-scripts/01-init-databases.sql",
+        "hash": "17687264953559586293"
+      },
+      {
+        "file": "infra/kong/kong.yml",
+        "hash": "2246430253624851627"
+      },
+      {
+        "file": "infra/redis-init.sh",
+        "hash": "5345620002587677757"
+      },
+      {
+        "file": "infra/service-integration.md",
+        "hash": "7496451825523661292"
+      },
+      {
+        "file": "nx.json",
+        "hash": "4570048097703661473"
+      },
+      {
+        "file": "package.json",
+        "hash": "14361233941403582318"
+      },
+      {
+        "file": "pnpm-lock.yaml",
+        "hash": "7000790041796349100"
+      },
+      {
+        "file": "pnpm-workspace.yaml",
+        "hash": "9716318188582482471"
+      },
+      {
+        "file": "scripts/migrate-all.sh",
+        "hash": "5845011436341666490"
+      },
+      {
+        "file": "services/messaging_service_web/views/channel_view.ex",
+        "hash": "15416192309529814931"
+      }
+    ],
+    "projectFileMap": {
+      "ecommerce-service": [
+        {
+          "file": "services/ecommerce-service/README.md",
+          "hash": "9369193890916858665"
+        },
+        {
+          "file": "services/ecommerce-service/mongo-init.js",
+          "hash": "13129389365100657496"
+        },
+        {
+          "file": "services/ecommerce-service/package.json",
+          "hash": "5341722533733493177",
+          "deps": [
+            "npm:@types/express@4.17.25",
+            "npm:@types/cors@2.8.19",
+            "npm:@types/uuid@9.0.8",
+            "npm:@types/jest@29.5.14",
+            "npm:@types/node@20.19.39",
+            "npm:typescript@5.9.3",
+            "npm:ts-node@10.9.2",
+            "npm:jest@29.7.0",
+            "npm:ts-jest@29.4.9",
+            "npm:eslint@8.57.1",
+            "npm:@typescript-eslint/eslint-plugin@6.21.0",
+            "npm:@typescript-eslint/parser@6.21.0",
+            "npm:express@4.22.1",
+            "npm:mongoose@8.23.1",
+            "npm:cors@2.8.6",
+            "npm:helmet@7.2.0",
+            "npm:dotenv@16.4.7",
+            "npm:joi@17.13.3",
+            "npm:winston@3.19.0",
+            "npm:uuid@9.0.1"
+          ]
+        },
+        {
+          "file": "services/ecommerce-service/project.json",
+          "hash": "3339572139519042169"
+        },
+        {
+          "file": "services/ecommerce-service/src/controllers/productController.ts",
+          "hash": "10139676036504494697"
+        },
+        {
+          "file": "services/ecommerce-service/src/index.ts",
+          "hash": "892205405709954648"
+        },
+        {
+          "file": "services/ecommerce-service/src/middleware/errorHandler.ts",
+          "hash": "16317466052703284870"
+        },
+        {
+          "file": "services/ecommerce-service/src/models/productModel.ts",
+          "hash": "15906927133343398088"
+        },
+        {
+          "file": "services/ecommerce-service/src/routes/cartRoutes.ts",
+          "hash": "4017884953791660724"
+        },
+        {
+          "file": "services/ecommerce-service/src/routes/orderRoutes.ts",
+          "hash": "9731437154371234926"
+        },
+        {
+          "file": "services/ecommerce-service/src/routes/productRoutes.ts",
+          "hash": "233066231701501835"
+        },
+        {
+          "file": "services/ecommerce-service/src/types/product.ts",
+          "hash": "7199851095077537620"
+        },
+        {
+          "file": "services/ecommerce-service/src/utils/database.ts",
+          "hash": "190319309366173568"
+        },
+        {
+          "file": "services/ecommerce-service/src/utils/logger.ts",
+          "hash": "13126100839820026096"
+        },
+        {
+          "file": "services/ecommerce-service/tsconfig.json",
+          "hash": "11430973783858348447"
+        }
+      ],
+      "web-corporate": [
+        {
+          "file": "apps/web-corporate/bun.lock",
+          "hash": "9951435104453280606"
+        },
+        {
+          "file": "apps/web-corporate/eslint.config.mjs",
+          "hash": "8825642953601741800"
+        },
+        {
+          "file": "apps/web-corporate/next.config.ts",
+          "hash": "17157214668998829023"
+        },
+        {
+          "file": "apps/web-corporate/package.json",
+          "hash": "12964781168988483548",
+          "deps": [
+            "npm:typescript@5.9.3",
+            "npm:@types/node@24.12.2",
+            "npm:@types/react@19.2.14",
+            "npm:@types/react-dom@19.2.3",
+            "npm:@tailwindcss/postcss@4.2.4",
+            "npm:tailwindcss@4.2.4",
+            "npm:eslint@9.39.4",
+            "npm:eslint-config-next@16.2.4",
+            "npm:next@16.2.4",
+            "npm:react@19.2.5",
+            "npm:react-dom@19.2.5"
+          ]
+        },
+        {
+          "file": "apps/web-corporate/postcss.config.mjs",
+          "hash": "535692822154927684"
+        },
+        {
+          "file": "apps/web-corporate/project.json",
+          "hash": "13886883063884428480"
+        },
+        {
+          "file": "apps/web-corporate/src/app/favicon.ico",
+          "hash": "9157999678830540297"
+        },
+        {
+          "file": "apps/web-corporate/src/app/globals.css",
+          "hash": "5644881507391387562"
+        },
+        {
+          "file": "apps/web-corporate/src/app/layout.tsx",
+          "hash": "13115904857556373646"
+        },
+        {
+          "file": "apps/web-corporate/src/app/page.tsx",
+          "hash": "1697805264871891328"
+        },
+        {
+          "file": "apps/web-corporate/tsconfig.json",
+          "hash": "4965826641429490352"
+        }
+      ],
+      "auth-service": [
+        {
+          "file": "services/auth-service/README.md",
+          "hash": "7584645215501765798"
+        },
+        {
+          "file": "services/auth-service/cmd/main.go",
+          "hash": "2982977033128745623"
+        },
+        {
+          "file": "services/auth-service/go.mod",
+          "hash": "16100585961325816185"
+        },
+        {
+          "file": "services/auth-service/internal/config/config.go",
+          "hash": "16804836018944677850"
+        },
+        {
+          "file": "services/auth-service/internal/database/db.go",
+          "hash": "3615257967803182498"
+        },
+        {
+          "file": "services/auth-service/internal/handlers/auth.go",
+          "hash": "8457552021823238884"
+        },
+        {
+          "file": "services/auth-service/internal/middleware/auth.go",
+          "hash": "12100386472345226413"
+        },
+        {
+          "file": "services/auth-service/internal/models/user.go",
+          "hash": "3125680610258711491"
+        },
+        {
+          "file": "services/auth-service/internal/repository/user_repository.go",
+          "hash": "578135942093225290"
+        },
+        {
+          "file": "services/auth-service/internal/service/auth_service.go",
+          "hash": "15881401515593613818"
+        },
+        {
+          "file": "services/auth-service/migrations/001_create_users_table.sql",
+          "hash": "5722400193601344896"
+        },
+        {
+          "file": "services/auth-service/pkg/auth/auth.go",
+          "hash": "6499016415338918053"
+        },
+        {
+          "file": "services/auth-service/pkg/jwt/jwt.go",
+          "hash": "15412159862909233533"
+        },
+        {
+          "file": "services/auth-service/project.json",
+          "hash": "3321003926415304554"
+        }
+      ],
+      "workflow-service": [
+        {
+          "file": "services/workflow-service/README.md",
+          "hash": "15458508163833055103"
+        },
+        {
+          "file": "services/workflow-service/config/config.exs",
+          "hash": "8983483017277715263"
+        },
+        {
+          "file": "services/workflow-service/config/dev.exs",
+          "hash": "17615807213269044504"
+        },
+        {
+          "file": "services/workflow-service/lib/workflow_service.ex",
+          "hash": "13936101500868086655"
+        },
+        {
+          "file": "services/workflow-service/lib/workflow_service/application.ex",
+          "hash": "858608518024785642"
+        },
+        {
+          "file": "services/workflow-service/lib/workflow_service/repo.ex",
+          "hash": "14649351841887598852"
+        },
+        {
+          "file": "services/workflow-service/lib/workflow_service/workflow.ex",
+          "hash": "18205491353215932350"
+        },
+        {
+          "file": "services/workflow-service/lib/workflow_service/workflow/board.ex",
+          "hash": "10507013433670732766"
+        },
+        {
+          "file": "services/workflow-service/lib/workflow_service/workflow/group.ex",
+          "hash": "3706137955564937757"
+        },
+        {
+          "file": "services/workflow-service/lib/workflow_service/workflow/item.ex",
+          "hash": "13887898076760207972"
+        },
+        {
+          "file": "services/workflow-service/lib/workflow_service_web.ex",
+          "hash": "16155345406460175986"
+        },
+        {
+          "file": "services/workflow-service/lib/workflow_service_web/controllers/board_controller.ex",
+          "hash": "4991421135136191888"
+        },
+        {
+          "file": "services/workflow-service/lib/workflow_service_web/controllers/health_controller.ex",
+          "hash": "16959411801604186860"
+        },
+        {
+          "file": "services/workflow-service/lib/workflow_service_web/endpoint.ex",
+          "hash": "3121593851656947237"
+        },
+        {
+          "file": "services/workflow-service/lib/workflow_service_web/router.ex",
+          "hash": "3297725900740584692"
+        },
+        {
+          "file": "services/workflow-service/lib/workflow_service_web/views/board_view.ex",
+          "hash": "3584100388124537204"
+        },
+        {
+          "file": "services/workflow-service/migrations/001_create_workflow_tables.sql",
+          "hash": "2272123527703120202"
+        },
+        {
+          "file": "services/workflow-service/mix.exs",
+          "hash": "13198414088702989220"
+        },
+        {
+          "file": "services/workflow-service/project.json",
+          "hash": "11352708129103400565"
+        }
+      ],
+      "job-service": [
+        {
+          "file": "services/job-service/Cargo.toml",
+          "hash": "10382764040785516632"
+        },
+        {
+          "file": "services/job-service/README.md",
+          "hash": "4491885991180728019"
+        },
+        {
+          "file": "services/job-service/migrations/001_create_jobs_tables.sql",
+          "hash": "12752785424878196740"
+        },
+        {
+          "file": "services/job-service/project.json",
+          "hash": "2814924262664346199"
+        },
+        {
+          "file": "services/job-service/src/config.rs",
+          "hash": "1752908936995596051"
+        },
+        {
+          "file": "services/job-service/src/handlers.rs",
+          "hash": "331517770468209093"
+        },
+        {
+          "file": "services/job-service/src/lib.rs",
+          "hash": "10594494504230366297"
+        },
+        {
+          "file": "services/job-service/src/main.rs",
+          "hash": "13952243311138906955"
+        },
+        {
+          "file": "services/job-service/src/models.rs",
+          "hash": "8139598063508750099"
+        },
+        {
+          "file": "services/job-service/src/routes.rs",
+          "hash": "15320718949934274217"
+        },
+        {
+          "file": "services/job-service/src/services.rs",
+          "hash": "4739606457037768630"
+        },
+        {
+          "file": "services/job-service/src/utils.rs",
+          "hash": "8359131609604387130"
+        }
+      ],
+      "ai-service": [
+        {
+          "file": "services/ai-service/README.md",
+          "hash": "17898851862908360497"
+        },
+        {
+          "file": "services/ai-service/project.json",
+          "hash": "8280996234505200581"
+        },
+        {
+          "file": "services/ai-service/requirements.txt",
+          "hash": "17440935700999211861"
+        },
+        {
+          "file": "services/ai-service/src/__init__.py",
+          "hash": "1112688138004833131"
+        },
+        {
+          "file": "services/ai-service/src/main.py",
+          "hash": "16245316254231131542"
+        },
+        {
+          "file": "services/ai-service/src/services/__init__.py",
+          "hash": "3782413449535397881"
+        },
+        {
+          "file": "services/ai-service/src/services/compliance_service.py",
+          "hash": "188764725172162777"
+        },
+        {
+          "file": "services/ai-service/src/services/dispatch_service.py",
+          "hash": "2420782114178307647"
+        },
+        {
+          "file": "services/ai-service/src/services/maintenance_service.py",
+          "hash": "636139117446917356"
+        },
+        {
+          "file": "services/ai-service/src/services/quote_service.py",
+          "hash": "14651729194471944193"
+        },
+        {
+          "file": "services/ai-service/src/services/search_service.py",
+          "hash": "4302496372161578095"
+        },
+        {
+          "file": "services/ai-service/src/services/vision_service.py",
+          "hash": "14001200156876498039"
+        }
+      ],
+      "messaging-service": [
+        {
+          "file": "services/messaging-service/README.md",
+          "hash": "3255373360874246412"
+        },
+        {
+          "file": "services/messaging-service/config/config.exs",
+          "hash": "12196094873796891940"
+        },
+        {
+          "file": "services/messaging-service/config/dev.exs",
+          "hash": "3705227491450600609"
+        },
+        {
+          "file": "services/messaging-service/lib/messaging_service.ex",
+          "hash": "16909279046713373033"
+        },
+        {
+          "file": "services/messaging-service/lib/messaging_service/application.ex",
+          "hash": "2277951570625938013"
+        },
+        {
+          "file": "services/messaging-service/lib/messaging_service/messaging.ex",
+          "hash": "4056197420722405043"
+        },
+        {
+          "file": "services/messaging-service/lib/messaging_service/messaging/channel.ex",
+          "hash": "11724673718741106570"
+        },
+        {
+          "file": "services/messaging-service/lib/messaging_service/messaging/message.ex",
+          "hash": "17842714253446315522"
+        },
+        {
+          "file": "services/messaging-service/lib/messaging_service/repo.ex",
+          "hash": "9411691740985566039"
+        },
+        {
+          "file": "services/messaging-service/lib/messaging_service_web.ex",
+          "hash": "3060560929552098535"
+        },
+        {
+          "file": "services/messaging-service/lib/messaging_service_web/controllers/channel_controller.ex",
+          "hash": "5640814243462300680"
+        },
+        {
+          "file": "services/messaging-service/lib/messaging_service_web/controllers/health_controller.ex",
+          "hash": "2665257596917417416"
+        },
+        {
+          "file": "services/messaging-service/lib/messaging_service_web/controllers/message_controller.ex",
+          "hash": "16671271408461059981"
+        },
+        {
+          "file": "services/messaging-service/lib/messaging_service_web/endpoint.ex",
+          "hash": "10547283038436049355"
+        },
+        {
+          "file": "services/messaging-service/lib/messaging_service_web/router.ex",
+          "hash": "1951480084873146566"
+        },
+        {
+          "file": "services/messaging-service/migrations/001_create_messaging_tables.sql",
+          "hash": "14555638647464143866"
+        },
+        {
+          "file": "services/messaging-service/mix.exs",
+          "hash": "12757609014807477618"
+        },
+        {
+          "file": "services/messaging-service/project.json",
+          "hash": "2662595437557508826"
+        }
+      ],
+      "user-service": [
+        {
+          "file": "services/user-service/README.md",
+          "hash": "3787083445163677685"
+        },
+        {
+          "file": "services/user-service/migrations/001_create_users_table.sql",
+          "hash": "7028053302441692854"
+        },
+        {
+          "file": "services/user-service/package.json",
+          "hash": "107768932309265155",
+          "deps": [
+            "npm:@types/express@4.17.25",
+            "npm:@types/pg@8.20.0",
+            "npm:@types/node@20.19.39",
+            "npm:@types/cors@2.8.19",
+            "npm:@types/jest@29.5.14",
+            "npm:typescript@5.9.3",
+            "npm:ts-node@10.9.2",
+            "npm:jest@29.7.0",
+            "npm:ts-jest@29.4.9",
+            "npm:eslint@8.57.1",
+            "npm:@typescript-eslint/eslint-plugin@6.21.0",
+            "npm:@typescript-eslint/parser@6.21.0",
+            "npm:express@4.22.1",
+            "npm:pg@8.20.0",
+            "npm:dotenv@16.4.7",
+            "npm:joi@17.13.3",
+            "npm:winston@3.19.0",
+            "npm:cors@2.8.6",
+            "npm:helmet@7.2.0"
+          ]
+        },
+        {
+          "file": "services/user-service/project.json",
+          "hash": "2635045453315075563"
+        },
+        {
+          "file": "services/user-service/src/config/config.ts",
+          "hash": "11745114276313066029"
+        },
+        {
+          "file": "services/user-service/src/controllers/userController.ts",
+          "hash": "18154042758271037398"
+        },
+        {
+          "file": "services/user-service/src/index.ts",
+          "hash": "11233323685361774347"
+        },
+        {
+          "file": "services/user-service/src/middleware/auth.ts",
+          "hash": "17860201248036538484"
+        },
+        {
+          "file": "services/user-service/src/middleware/errorHandler.ts",
+          "hash": "7603262967051369180"
+        },
+        {
+          "file": "services/user-service/src/models/userModel.ts",
+          "hash": "13760423969391738600"
+        },
+        {
+          "file": "services/user-service/src/routes/userRoutes.ts",
+          "hash": "1922195589305975085"
+        },
+        {
+          "file": "services/user-service/src/types/user.ts",
+          "hash": "11334226668993244439"
+        },
+        {
+          "file": "services/user-service/src/utils/logger.ts",
+          "hash": "8969933553021024184"
+        },
+        {
+          "file": "services/user-service/tsconfig.json",
+          "hash": "11430973783858348447"
+        }
+      ],
+      "inventory-service": [
+        {
+          "file": "services/inventory-service/Cargo.toml",
+          "hash": "13470991430429023195"
+        },
+        {
+          "file": "services/inventory-service/README.md",
+          "hash": "1966983483163911903"
+        },
+        {
+          "file": "services/inventory-service/migrations/001_create_inventory_tables.sql",
+          "hash": "10968147928655748780"
+        },
+        {
+          "file": "services/inventory-service/project.json",
+          "hash": "4834172850634082900"
+        },
+        {
+          "file": "services/inventory-service/src/config.rs",
+          "hash": "16658638142036634098"
+        },
+        {
+          "file": "services/inventory-service/src/handlers.rs",
+          "hash": "17241304399840408149"
+        },
+        {
+          "file": "services/inventory-service/src/lib.rs",
+          "hash": "3394440869666049407"
+        },
+        {
+          "file": "services/inventory-service/src/main.rs",
+          "hash": "13966148359438498824"
+        },
+        {
+          "file": "services/inventory-service/src/models.rs",
+          "hash": "6204944887294123824"
+        },
+        {
+          "file": "services/inventory-service/src/routes.rs",
+          "hash": "12613787352278885726"
+        },
+        {
+          "file": "services/inventory-service/src/utils.rs",
+          "hash": "18347357671960373013"
+        }
+      ],
+      "notification-service": [
+        {
+          "file": "services/notification-service/README.md",
+          "hash": "2447861747793157194"
+        },
+        {
+          "file": "services/notification-service/cmd/main.go",
+          "hash": "8287812988491147260"
+        },
+        {
+          "file": "services/notification-service/go.mod",
+          "hash": "9207706993497897571"
+        },
+        {
+          "file": "services/notification-service/internal/config/config.go",
+          "hash": "18132870146791020364"
+        },
+        {
+          "file": "services/notification-service/internal/handlers/notification.go",
+          "hash": "846724435315193934"
+        },
+        {
+          "file": "services/notification-service/internal/models/notification.go",
+          "hash": "9115285067986680675"
+        },
+        {
+          "file": "services/notification-service/pkg/email/email.go",
+          "hash": "2712295505429653858"
+        },
+        {
+          "file": "services/notification-service/pkg/push/push.go",
+          "hash": "10869611197516112355"
+        },
+        {
+          "file": "services/notification-service/pkg/sms/sms.go",
+          "hash": "3192287539909678116"
+        },
+        {
+          "file": "services/notification-service/project.json",
+          "hash": "1321830605015739309"
+        }
+      ],
+      "erp-service": [
+        {
+          "file": "services/erp-service/README.md",
+          "hash": "10228468112293085881"
+        },
+        {
+          "file": "services/erp-service/migrations/001_create_erp_tables.sql",
+          "hash": "16692620879206325177"
+        },
+        {
+          "file": "services/erp-service/pom.xml",
+          "hash": "1325607921067374968"
+        },
+        {
+          "file": "services/erp-service/project.json",
+          "hash": "1656011172979155738"
+        },
+        {
+          "file": "services/erp-service/src/main/java/com/bellwether/swe/erp/ErpServiceApplication.java",
+          "hash": "10945314831214021026"
+        },
+        {
+          "file": "services/erp-service/src/main/java/com/bellwether/swe/erp/controller/HealthController.java",
+          "hash": "16813460381957481290"
+        },
+        {
+          "file": "services/erp-service/src/main/java/com/bellwether/swe/erp/controller/InvoiceController.java",
+          "hash": "583742315487799258"
+        },
+        {
+          "file": "services/erp-service/src/main/java/com/bellwether/swe/erp/dto/InvoiceDto.java",
+          "hash": "11366268536076683206"
+        },
+        {
+          "file": "services/erp-service/src/main/java/com/bellwether/swe/erp/dto/InvoiceItemDto.java",
+          "hash": "16018029632601061928"
+        },
+        {
+          "file": "services/erp-service/src/main/java/com/bellwether/swe/erp/model/Invoice.java",
+          "hash": "11703544914728251537"
+        },
+        {
+          "file": "services/erp-service/src/main/java/com/bellwether/swe/erp/model/InvoiceItem.java",
+          "hash": "18246697464811321122"
+        },
+        {
+          "file": "services/erp-service/src/main/java/com/bellwether/swe/erp/model/InvoiceStatus.java",
+          "hash": "12467536519529837808"
+        },
+        {
+          "file": "services/erp-service/src/main/java/com/bellwether/swe/erp/repository/InvoiceRepository.java",
+          "hash": "13185072839278956969"
+        },
+        {
+          "file": "services/erp-service/src/main/java/com/bellwether/swe/erp/service/InvoiceService.java",
+          "hash": "4669087522492216601"
+        },
+        {
+          "file": "services/erp-service/src/main/resources/application.properties",
+          "hash": "17290623457377862956"
+        }
+      ]
+    }
+  },
+  "externalNodesHash": "77196247286425060"
+}

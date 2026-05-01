@@ -1,0 +1,2288 @@
+{
+  "apps/web-corporate": {
+    "root": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.1": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.2": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.executor": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options.script": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.scriptContent": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.runCommand": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.executor": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.options": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.metadata": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.options.script": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.metadata.scriptContent": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.metadata.runCommand": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.typecheck": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.typecheck.executor": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.typecheck.options": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.typecheck.metadata": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.typecheck.options.script": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.typecheck.metadata.scriptContent": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.typecheck.metadata.runCommand": [
+      "apps/web-corporate/package.json",
+      "nx/core/package-json"
+    ],
+    "$schema": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.type:app": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.platform:web": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.defaultConfiguration": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.outputPath": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.outputPath": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.production": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.defaultConfiguration": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.buildTarget": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.dev": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.development": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.development.buildTarget": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.development.dev": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.production": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.production.buildTarget": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.production.dev": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.export": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.export.executor": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.export.options": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.export.options.buildTarget": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.type-check": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.type-check.executor": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.type-check.options": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.type-check.options.command": [
+      "apps/web-corporate/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "services/ecommerce-service": {
+    "root": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:public": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.1": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.2": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.3": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.description": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageMain": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.executor": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.options": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.metadata": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.options.script": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.metadata.scriptContent": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.metadata.runCommand": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.executor": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options.script": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.scriptContent": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.runCommand": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:watch": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:watch.executor": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:watch.options": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:watch.metadata": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:watch.options.script": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:watch.metadata.scriptContent": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:watch.metadata.runCommand": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.lint:fix": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.lint:fix.executor": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.lint:fix.options": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.lint:fix.metadata": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.lint:fix.options.script": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.lint:fix.metadata.scriptContent": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.lint:fix.metadata.runCommand": [
+      "services/ecommerce-service/package.json",
+      "nx/core/package-json"
+    ],
+    "$schema": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.type:service": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.language:typescript": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.main": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.tsConfig": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.outputPath": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.command": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.command": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.executor": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.options": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.options.command": [
+      "services/ecommerce-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "services/user-service": {
+    "root": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:public": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.1": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.2": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.3": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.description": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageMain": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.executor": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.options": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.metadata": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.options.script": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.metadata.scriptContent": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.metadata.runCommand": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.executor": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options.script": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.scriptContent": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.runCommand": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:watch": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:watch.executor": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:watch.options": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:watch.metadata": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:watch.options.script": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:watch.metadata.scriptContent": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:watch.metadata.runCommand": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.lint:fix": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.lint:fix.executor": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.lint:fix.options": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.lint:fix.metadata": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.lint:fix.options.script": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.lint:fix.metadata.scriptContent": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.lint:fix.metadata.runCommand": [
+      "services/user-service/package.json",
+      "nx/core/package-json"
+    ],
+    "$schema": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.type:service": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.language:typescript": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.main": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.tsConfig": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.outputPath": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.command": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.command": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.executor": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.options": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.options.command": [
+      "services/user-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "services/ai-service": {
+    "root": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.type:service": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.language:python": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.command": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.command": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.executor": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.options": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.options.command": [
+      "services/ai-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "services/auth-service": {
+    "root": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.type:service": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.language:go": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.command": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.command": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.executor": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.options": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.options.command": [
+      "services/auth-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "services/erp-service": {
+    "root": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.type:service": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.language:java": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.command": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.command": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.executor": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.options": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.options.command": [
+      "services/erp-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "services/inventory-service": {
+    "root": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.type:service": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.language:rust": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.command": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.command": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.executor": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.options": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.options.command": [
+      "services/inventory-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "services/job-service": {
+    "root": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.type:service": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.language:rust": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.command": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.command": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.executor": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.options": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.options.command": [
+      "services/job-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "services/messaging-service": {
+    "root": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.type:service": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.language:elixir": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.command": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.command": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.executor": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.options": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.options.command": [
+      "services/messaging-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "services/notification-service": {
+    "root": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.type:service": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.language:go": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.command": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.command": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.executor": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.options": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.options.command": [
+      "services/notification-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "services/workflow-service": {
+    "root": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.type:service": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.language:elixir": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.command": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.command": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.executor": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.options": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.deps.options.command": [
+      "services/workflow-service/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  }
+}

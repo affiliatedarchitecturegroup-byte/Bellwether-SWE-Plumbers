@@ -1,0 +1,21 @@
+{
+  "run": {
+    "command": "nx build job-service",
+    "startTime": "2026-05-01T13:21:56.373Z",
+    "endTime": "2026-05-01T13:21:56.396Z",
+    "inner": false
+  },
+  "tasks": [
+    {
+      "taskId": "job-service:build",
+      "target": "build",
+      "projectName": "job-service",
+      "hash": "9820675213082403723",
+      "startTime": "2026-05-01T13:21:56.383Z",
+      "endTime": "2026-05-01T13:21:56.393Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 1
+    }
+  ]
+}

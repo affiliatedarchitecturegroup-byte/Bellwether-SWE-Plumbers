@@ -12,6 +12,7 @@ mod config;
 mod handlers;
 mod models;
 mod routes;
+mod services;
 mod utils;
 
 #[tokio::main]
@@ -36,13 +37,17 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
     sqlx::migrate!("./migrations").run(&db_pool).await?;
     tracing::info!("Database migrations completed");
 
+    // Initialize job service
+    let job_service = services::JobService::new(db_pool.clone());
+    tracing::info!("Job service initialized");
+
     // Build application with routes
     let app = Router::new()
         .route("/health", get(health_check))
         .nest("/api/v1/jobs", routes::job_routes())
         .layer(TraceLayer::new_for_http())
         .layer(CorsLayer::permissive())
-        .with_state(db_pool);
+        .with_state(job_service);
 
     // Run server
     let addr = SocketAddr::from(([0, 0, 0, 0], config.port));
