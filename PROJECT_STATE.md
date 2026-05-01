@@ -10,9 +10,9 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P0.11 (IN PROGRESS) |
-| **Overall Progress** | 10 / 150 iterations complete |
-| **Next Action** | Complete P0.11 — Messaging service foundation |
+| **Current Iteration** | P0.12 (NEXT TO START) |
+| **Overall Progress** | 11 / 150 iterations complete |
+| **Next Action** | Begin P0.12 — AI service foundation |
 
 ---
 
@@ -123,11 +123,22 @@
 - ✅ Committed, pushed branch, merged PR to main
 - ✅ Updated PROJECT_STATE.md
 
+**P0.11: Messaging service foundation** (Completed April 2026)
+- ✅ Created Elixir/Phoenix service structure with Ecto PostgreSQL integration and Phoenix Channels
+- ✅ Implemented channel/message CRUD operations with Phoenix contexts, controllers, and views
+- ✅ Added channel types (public/private/direct) and message threading with parent/child relationships
+- ✅ Created Ecto schemas with validation, associations, and database constraints
+- ✅ Configured Phoenix router with RESTful API endpoints and real-time WebSocket support
+- ✅ Configured Nx project for Elixir service with build/serve/test/lint Mix targets
+- ✅ Added comprehensive service README with API docs, database schema, and real-time messaging features
+- ✅ Committed, pushed branch, merged PR to main
+- ✅ Updated PROJECT_STATE.md
+
 ---
 
 ## 🔄 IN PROGRESS
 
-**P0.11: Messaging service foundation**
+*(None — ready for next iteration)*
 - ✅ Created Elixir/Phoenix service structure with Ecto PostgreSQL integration
 - ✅ Implemented channel/message CRUD operations with Phoenix contexts, controllers, views
 - ✅ Added channel types (public/private/direct) and message threading support
@@ -220,7 +231,7 @@
 
 | Phase | Iterations | Complete | Remaining | % Done |
 |---|---|---|---|---|
-| Phase 0 — Foundations | 12 | 10 | 2 | 83% |
+| Phase 0 — Foundations | 12 | 11 | 1 | 92% |
 | Phase 1 — Core Platform | 48 | 0 | 48 | 0% |
 | Phase 2 — Intelligence Layer | 52 | 0 | 52 | 0% |
 | Phase 3 — Scale & Optimise | 38 | 0 | 38 | 0% |
@@ -256,7 +267,7 @@
 | inventory-service | Rust | 🟡 In progress | PostgreSQL | — |
 | notification-service | Go | 🟡 In progress | PostgreSQL + Redis | — |
 | workflow-service | Elixir | 🟡 In progress | PostgreSQL | — |
-| messaging-service | Elixir | ⚪ Not started | PostgreSQL+Redis | — |
+| messaging-service | Elixir | 🟡 In progress | PostgreSQL+Redis | — |
 | ai-service | Python | ⚪ Not started | — | — |
 | blockchain-service | TypeScript | ⚪ Not started | — | — |
 | analytics-service | Python | ⚪ Not started | ClickHouse | — |
@@ -297,13 +308,13 @@
 | Category | Target SLOC | Written | % |
 |---|---|---|---|
 | Frontend | 156,000 | ~1,200 | ~0.8% |
-| Backend Services | 152,700 | ~7,206 | ~4.7% |
+| Backend Services | 152,700 | ~8,237 | ~5.4% |
 | Smart Contracts | 7,300 | 0 | 0% |
 | Infrastructure | 10,600 | ~332 | ~3% |
 | Shared Libraries | 11,500 | 0 | 0% |
 | Testing Suite | 52,500 | 0 | 0% |
 | Documentation | 7,500 | 0 | 0% |
-| **TOTAL** | **398,100** | **~8,738** | **~2.2%** |
+| **TOTAL** | **398,100** | **~9,769** | **~2.5%** |
 
 ---
 
