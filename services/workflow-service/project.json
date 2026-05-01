@@ -1,0 +1,40 @@
+{
+  "name": "workflow-service",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "services/workflow-service/lib",
+  "projectType": "application",
+  "tags": ["type:service", "language:elixir"],
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/workflow-service && mix compile"
+      },
+      "outputs": ["{projectRoot}/_build"]
+    },
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/workflow-service && mix phx.server"
+      }
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/workflow-service && mix test"
+      }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/workflow-service && mix format"
+      }
+    },
+    "deps": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "cd services/workflow-service && mix deps.get"
+      }
+    }
+  }
+}

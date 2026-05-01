@@ -10,9 +10,9 @@
 |---|---|
 | **Current Phase** | Phase 0 — Foundations |
 | **Current Sub-Phase** | P0 — Pre-start (planning complete) |
-| **Current Iteration** | P1.0 (NEXT TO START) |
+| **Current Iteration** | P0.10 (IN PROGRESS) |
 | **Overall Progress** | 9 / 150 iterations complete |
-| **Next Action** | Begin P1.0 — Phase 1 transition |
+| **Next Action** | Complete P0.10 — Workflow service foundation |
 
 ---
 
@@ -116,7 +116,15 @@
 
 ## 🔄 IN PROGRESS
 
-*(None — ready for next iteration)*
+**P0.10: Workflow service foundation**
+- ✅ Created Elixir/Phoenix service structure with Ecto PostgreSQL integration
+- ✅ Implemented board/group/item CRUD operations with Phoenix contexts and controllers
+- ✅ Added workflow models with relationships (Board → Groups → Items) and custom fields
+- ✅ Created Ecto schemas with validation, associations, and database constraints
+- ✅ Configured Phoenix router with RESTful API endpoints and health checks
+- ✅ Configured Nx project for Elixir service with build/serve/test/lint targets
+- ✅ Added comprehensive service README with API docs, database schema, and PM features
+- ⏳ Update PROJECT_STATE.md after completion
 - ✅ Created Go service structure with standard layout (cmd/, internal/, pkg/)
 - ✅ Implemented multi-channel notification models (email/SMS/push/in-app) with status tracking
 - ✅ Added notification types for business events (job_assigned, invoice_sent, low_stock, etc.)
